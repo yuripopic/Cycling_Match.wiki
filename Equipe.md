@@ -1,4 +1,4 @@
-## Integrantes do time da Cycling Match
+# Integrantes do projeto
 
 <table>
   <thead>
