@@ -7,3 +7,8 @@
 
 
 ***
+
+## Análise
+* [💲Financeira](https://github.com/yuripopic/Cycling_Match/wiki/Financeira)
+* [📈Mercado](https://github.com/yuripopic/Cycling_Match/wiki/Mercado)
+* [⚠️Riscos](https://github.com/yuripopic/Cycling_Match/wiki/Riscos)
