@@ -22,4 +22,5 @@
     </tr>
   </tbody>
 </table>
-### Gerente do projeto -> Yuri 
+
+**Gerente do projeto -> Yuri **
