@@ -5,7 +5,6 @@
     <tr>
       <td>Nomes</td>
       <td>RA</th>
-      <
     </tr>
   </thead>
   <tbody>
