@@ -20,6 +20,6 @@
       <td><a href="https://github.com/gianmbraga">Gianpietro Malheiros Braga</a></td>
       <td>22.121.054-5</td>
     </tr>
-   ### Gerente do projeto: Yuri Tierno Popic
+### Gerente do projeto: Yuri Tierno Popic
   </tbody>
 </table>
