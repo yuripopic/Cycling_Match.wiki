@@ -1,4 +1,4 @@
-### Integrantes do time da Tireguard Delivery
+## Integrantes do time da Cycling Match
 
 <table>
   <thead>
@@ -9,7 +9,7 @@
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://github.com/yuripopic">Yuri Tierno Popic</a> (Gerente)</td>
+      <td><a href="https://github.com/yuripopic">Yuri Tierno Popic</a></td>
       <td>22.121.046-1</td>
     </tr>
     <tr>
