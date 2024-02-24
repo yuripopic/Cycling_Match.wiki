@@ -1,5 +1,7 @@
 ## Integrantes do time da Cycling Match
 
+**Gerente do projeto -> Yuri **
+
 <table>
   <thead>
     <tr>
@@ -23,4 +25,4 @@
   </tbody>
 </table>
 
-**Gerente do projeto -> Yuri **
+
