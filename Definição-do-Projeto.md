@@ -24,7 +24,12 @@ Atividade física e esportiva (ciclismo)
 
 ## Justificativa da Escolha
 
+* Comunidade Ciclística Ativa: Muitas regiões têm comunidades de ciclistas ativos que buscam oportunidades para se conectar com outros entusiastas, descobrir novas rotas e compartilhar experiências. Um aplicativo dedicado a essa comunidade pode preencher uma lacuna existente ao fornecer uma plataforma centralizada para facilitar essas conexões.
+* Facilidade de Localização de Grupos: Com o aplicativo, os ciclistas terão uma maior facilidade em encontrar grupos próximos a eles, proporcionando uma experiência mais acessível e conveniente para os usuários.
+* Ampla Integração com os Usuários: O aplicativo será projetado com uma ampla integração com os usuários, permitindo que eles personalizem seus perfis, contribuam com rotas e compartilhem experiências. Isso não apenas aumentará o engajamento dos usuários, mas também enriquecerá a comunidade ciclística ao proporcionar uma variedade de perspectivas e informações úteis.
+* Benefícios Sociais e de Saúde: O ciclismo em grupo não apenas promove a saúde física, mas também oferece benefícios sociais significativos, como a construção de amizades, o compartilhamento de conhecimentos e a motivação mútua. Um aplicativo que facilite essas interações pode incentivar mais pessoas a se envolverem nessa atividade e a colher os benefícios associados.
 
+Portanto, a escolha do tema do projeto é justificada pela oportunidade de atender a uma demanda existente, promover hábitos saudáveis e sociais, aproveitar as tecnologias modernas, proporcionar uma experiência mais acessível aos usuários, e potencialmente estabelecer uma comunidade vibrante em torno do ciclismo em grupo.
 
 ## Pesquisa de Reuso
 
