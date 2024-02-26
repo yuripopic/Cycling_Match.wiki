@@ -15,6 +15,14 @@ Atividade física e esportiva (ciclismo)
 4. Segurança: Promover a segurança dos ciclistas, fornecendo informações sobre as condições das rotas, alertas meteorológicos e dicas de segurança.
 5. Integração Social: Incentivar a interação social entre os membros do grupo, permitindo compartilhamento de fotos, conquistas pessoais e feedback sobre os passeios.
 
+## Requisitos 
+
+1. Perfil do Usuário: Cada usuário terá um perfil personalizado e verificado onde poderão adicionar informações sobre suas preferências de ciclismo, nível de experiência e interesses.
+2. Mapas e Rotas: Integração com serviços de mapas para visualizar rotas populares para ciclismo na área, com a capacidade de salvar e compartilhar novas rotas.
+3. Agendamento de Passeios: Funcionalidade para criar eventos de passeios de bicicleta, especificando local, data, hora e nível de dificuldade, permitindo que outros usuários se juntem.
+4. Sistema de Notificações: Envio de notificações para lembretes de eventos, atualizações sobre novos passeios e mensagens de grupo.
+5. Avaliação e Feedback: Os usuários podem avaliar os passeios e fornecer feedback sobre a experiência, ajudando a melhorar futuros eventos.
+
 ## Justificativa da Escolha
 
 
