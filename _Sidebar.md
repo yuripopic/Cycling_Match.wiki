@@ -3,7 +3,7 @@
 ## Sobre nós
 * [🏡 Home](https://github.com/yuripopic/Cycling_Match/wiki)
 * [🤝 Equipe](https://github.com/yuripopic/Cycling_Match/wiki/Equipe)
-* [📚 Definição](https://github.com/yuripopic/Cycling_Match/wiki/Sobre)
+* [📚 Definição](https://github.com/yuripopic/Cycling_Match/wiki/Defini%C3%A7%C3%A3o-do-Projeto)
 
 ## Análises
 * [💵 Financeira](https://github.com/yuripopic/Cycling_Match/wiki/Financeira)
