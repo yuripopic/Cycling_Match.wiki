@@ -18,4 +18,10 @@ Atividade física e esportiva (ciclismo)
 ## Justificativa da Escolha
 
 
+
 ## Pesquisa de Reuso
+
+
+
+## Notícia Escolhida
+[Pedalar em grupos de ciclismo é uma boa ideia?](https://blog.diasbike.com.br/cicloturismo-mobilidade-urbana-esportes/pedalar-grupos-ciclismo-boa-ideia/)
