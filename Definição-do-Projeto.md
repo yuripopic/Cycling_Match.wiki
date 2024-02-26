@@ -5,7 +5,7 @@
 
 ## Área de Domínio 
 
-Esporte
+Atividades físicas e esportivas (ciclismo)
 
 ## Objetivos:
 
