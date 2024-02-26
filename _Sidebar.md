@@ -7,7 +7,6 @@
 
 
 ***
-
 ## Análises
 * [💵 Financeira](https://github.com/yuripopic/Cycling_Match/wiki/Financeira)
 * [📈 Mercado](https://github.com/yuripopic/Cycling_Match/wiki/Mercado)
