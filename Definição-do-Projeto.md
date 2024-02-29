@@ -43,5 +43,11 @@ O Strava é uma plataforma que permite aos usuários rastrearem suas atividades 
 
 Essas funcionalidades podem ajudar a tornar o CyclingMatch uma plataforma abrangente para entusiastas do ciclismo, oferecendo recursos para acompanhar, melhorar e desfrutar de suas experiências de ciclismo, além de conectar-se com outros ciclistas e eventos na comunidade.
 
+## Técnicas de Reuso
+
+* Padrões de projeto e Padrões de arquitetura;
+* Linhas de Produto de Software;
+* Desenvolvimento Baseado em Componentes;
+
 ## Notícia Escolhida
 [Pedalar em grupos de ciclismo é uma boa ideia?](https://blog.diasbike.com.br/cicloturismo-mobilidade-urbana-esportes/pedalar-grupos-ciclismo-boa-ideia/)
