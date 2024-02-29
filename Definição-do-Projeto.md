@@ -29,7 +29,19 @@ Portanto, a escolha do tema do projeto é justificada pela oportunidade promover
 
 ## Pesquisa de Reuso
 
+Appito – https://appito.com/
 
+O Appito de futebol é um aplicativo que facilita a organização de eventos esportivos, especialmente partidas de futebol entre amigos. Ele permite que os usuários criem eventos, convidem amigos, definam local, data e horário, e até mesmo acompanhem estatísticas e pontuações dos jogos.
+
+Agora, considerando essa plataforma, podemos pensar em como integrar sua funcionalidade o CyclingMatch. Em resumo seria criar um aplicativo que permite aos usuários organizarem passeios de bicicleta em grupo. Assim como no Appito de futebol, os usuários poderiam criar eventos para passeios de bicicleta, convidar amigos e definir detalhes como rota, ponto de encontro, data e horário.
+
+Dessa forma, ao unir a funcionalidade do Appito de futebol com um novo aplicativo de eventos de ciclismo, poderíamos criar uma plataforma abrangente que facilita a organização de passeios de bicicleta em grupo, tornando a experiência de pedalar ainda mais social e divertida.
+
+Strava -https://www.strava.com/
+
+O Strava é uma plataforma que permite aos usuários rastrearem suas atividades esportivas, como corrida, ciclismo e natação, usando GPS. Ele registra informações como distância percorrida, tempo, ritmo e elevação, além de fornecer análises detalhadas do desempenho. Os usuários podem compartilhar suas atividades, conectar-se com amigos, participar de desafios e competir em segmentos específicos de rotas. Incluindo as seguintes funcionalidades: Rastreamento de Atividades, Estatísticas de Desempenho, Compartilhamento de Atividades, Desafios e Metas, Segmentos e Classificações, Eventos de Ciclismo.
+
+Essas funcionalidades podem ajudar a tornar o CyclingMatch uma plataforma abrangente para entusiastas do ciclismo, oferecendo recursos para acompanhar, melhorar e desfrutar de suas experiências de ciclismo, além de conectar-se com outros ciclistas e eventos na comunidade.
 
 ## Notícia Escolhida
 [Pedalar em grupos de ciclismo é uma boa ideia?](https://blog.diasbike.com.br/cicloturismo-mobilidade-urbana-esportes/pedalar-grupos-ciclismo-boa-ideia/)
