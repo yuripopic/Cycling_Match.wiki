@@ -11,7 +11,7 @@
 * [⚠️ Riscos](https://github.com/yuripopic/Cycling_Match/wiki/Riscos)
 
 ## Modelo Canva
-* [🖊 Canva](https://github.com/yuripopic/Cycling_Match/wiki/canva)
+* [🖋 Canva](https://github.com/yuripopic/Cycling_Match/wiki/canva)
 
 ## Modelagem
 * [📝 Casos de uso](https://github.com/yuripopic/Cycling_Match/wiki/casos_de_uso)
