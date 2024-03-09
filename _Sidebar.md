@@ -10,8 +10,8 @@
 * [📈 Mercado](https://github.com/yuripopic/Cycling_Match/wiki/Mercado)
 * [⚠️ Riscos](https://github.com/yuripopic/Cycling_Match/wiki/Riscos)
 
-## Modelo Canva
+## Faces do Projeto
 * [🖋 Canva](https://github.com/yuripopic/Cycling_Match/wiki/canva)
 
-## Modelagem
+## Engenharia
 * [📝 AsIs](https://github.com/yuripopic/Cycling_Match/wiki/casos_de_uso)
