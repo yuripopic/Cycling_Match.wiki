@@ -14,4 +14,4 @@
 * [🖋 Canva](https://github.com/yuripopic/Cycling_Match/wiki/canva)
 
 ## Modelagem
-* [📝 Casos de uso](https://github.com/yuripopic/Cycling_Match/wiki/casos_de_uso)
+* [📝 AsIs](https://github.com/yuripopic/Cycling_Match/wiki/casos_de_uso)
