@@ -6,6 +6,6 @@
 
 ## Melhorias
 
-1. Otimização da introdução à algum grupo;
+1. Otimização na introdução do usuário à algum grupo;
 2. Mostrar grupos com rotas perto do usuário de acordo com sua localização;
 3. Promover uma maior segurança.
