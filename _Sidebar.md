@@ -9,7 +9,7 @@
 * [🖋 Canva](https://github.com/yuripopic/Cycling_Match/wiki/canva)
 
 ## Engenharia
-* [📝 AsIs](https://github.com/yuripopic/Cycling_Match/wiki/casos_de_uso)
+* [📝 AsIs](https://github.com/yuripopic/Cycling_Match/wiki/asis)
 
 ## Análises
 * [💵 Financeira](https://github.com/yuripopic/Cycling_Match/wiki/Financeira)
