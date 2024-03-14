@@ -12,6 +12,7 @@
 * [📝 AsIs](https://github.com/yuripopic/Cycling_Match/wiki/asis)
 * [🧾 Requisitos Não Funcionais](https://github.com/yuripopic/Cycling_Match/wiki/requisitos_não_funcionais)
 * [📑 ToBe](https://github.com/yuripopic/Cycling_Match/wiki/to_be)
+* [🔨 Casos de Uso](https://github.com/yuripopic/Cycling_Match/wiki/casos_de_uso)
 
 ## Análises
 * [💵 Financeira](https://github.com/yuripopic/Cycling_Match/wiki/Financeira)
