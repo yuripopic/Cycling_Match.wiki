@@ -10,7 +10,7 @@
 
 ## Engenharia
 * [📝 AsIs](https://github.com/yuripopic/Cycling_Match/wiki/asis)
-* [🧾 Requisitos Não Funcionais](https://github.com/yuripopic/Cycling_Match/wiki/req)
+* [🧾 Requisitos Não Funcionais](https://github.com/yuripopic/Cycling_Match/wiki/requisitos_não_funcionais)
 
 ## Análises
 * [💵 Financeira](https://github.com/yuripopic/Cycling_Match/wiki/Financeira)
