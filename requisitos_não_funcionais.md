@@ -2,11 +2,11 @@
 
 ## Desempenho:
 
-* O tempo de carregamento das rotas e das informações do grupo deve ser mínimo, mesmo em conexões de internet mais lentas.
+* O tempo de carregamento das rotas e das informações dos grupos devem ser dentro de 1 minuto, mesmo em conexões de internet mais lentas.
 
 ## Disponibilidade:
 
-* O aplicativo deve estar disponível a todo momento, para que os ciclistas possam acessá-lo sempre que desejarem planejar ou participar de um passeio.
+* O aplicativo deve estar disponível em 99% do tempo, para que os ciclistas possam acessá-lo sempre que desejarem planejar ou participar de um passeio.
 * Deve ser implementado um sistema de backup e recuperação para minimizar o tempo de inatividade em caso de falhas.
 
 ## Segurança:
@@ -20,14 +20,14 @@
 
 ## Compatibilidade:
 
-* O aplicativo deve ser compatível com uma ampla gama de dispositivos móveis para garantir que os usuários possam acessá-lo independentemente do dispositivo que estão usando.
+* O aplicativo deve ser compatível com uma ampla variedade de dispositivos móveis para garantir que os usuários possam acessá-lo independentemente do dispositivo que estão usando.
 
 ## Facilidade de uso:
 
 * A interface do usuário deve ser intuitiva e fácil de usar, mesmo para ciclistas iniciantes ou menos experientes com tecnologia.
-* As funcionalidades-chave, como a criação de grupos, a busca de rotas e a comunicação entre os membros do grupo, devem ser acessíveis com poucos cliques.
+* As funcionalidades, como a criação de grupos, a busca de rotas e a comunicação entre os membros do grupo, devem ser acessíveis com poucos cliques.
 
 ## Manutenção:
 
 * Deve ser implementado um sistema de monitoramento para identificar e corrigir proativamente quaisquer problemas de desempenho, segurança ou disponibilidade.
-* As atualizações do software devem ser feitas de forma transparente, sem interromper o acesso dos usuários ao aplicativo.
+* As atualizações do software devem ser feitas de forma que ocupe 1% do uso da plataforma, para não impactar no acesso dos usuários.
