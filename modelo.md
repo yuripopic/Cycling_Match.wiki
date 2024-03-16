@@ -4,6 +4,10 @@
 
 ## Melhorias
 
+1. Otimização na introdução do usuário à algum grupo;
+2. Mostrar grupos com rotas perto do usuário de acordo com sua localização;
+3. Promover uma maior segurança.
+
 # Diagrama To Be 
 
 ## Detalhamento de Tarefas
