@@ -2,8 +2,6 @@
 
 # Itens de Configuração (IC's)
 
-# Itens de Configuração (ICS) para o App de Organização de Grupos de Ciclistas:
-
 ## Modelo MVC para Aplicação Móvel
 
 **Autor:** Desenvolvedor<br>
