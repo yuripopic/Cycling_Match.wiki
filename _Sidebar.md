@@ -23,7 +23,7 @@
 * [🤝 IOS/Atributos](https://github.com/yuripopic/Cycling_Match/wiki/ios_atributos)
 * [🤝 Organização do Repositório](https://github.com/yuripopic/Cycling_Match/wiki/repositorio)
 * [🤝 Processos de Alterações](https://github.com/yuripopic/Cycling_Match/wiki/alteracoes)
-* [🤝 IOS/Atributos](https://github.com/yuripopic/Cycling_Match/wiki/ios_atributos)
+* [🤝 Processo de Versionamento](https://github.com/yuripopic/Cycling_Match/wiki/versionamento)
 
 ---------------------------------------------------------------------------------------------------------------
 
