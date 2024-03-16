@@ -19,7 +19,6 @@
 
 ## Gestão de Configuração
 
-* [🤝 IC's/Atributos](https://github.com/yuripopic/Cycling_Match/wiki/ics_atributos)
 * [🤝 Processos de Alterações](https://github.com/yuripopic/Cycling_Match/wiki/alteracoes)
 * [🤝 Processo de Versionamento](https://github.com/yuripopic/Cycling_Match/wiki/versionamento)
 
