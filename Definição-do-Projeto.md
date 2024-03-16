@@ -2,13 +2,10 @@
 
 Atividade física e esportiva (ciclismo)
 
-## Objetivos:
+## Justificativa da Escolha
 
-1. Facilitar a Organização de Passeios em Grupo: Permitir que os usuários criem, encontrem e participem de grupos de ciclistas com interesses semelhantes em sua região.
-2. Localização e Rotas: Utilizar a geolocalização para identificar rotas para passeios de bicicleta em uma localização perto do usuário, sugerindo pontos de encontro convenientes e rotas seguras.
-3. Comunicação em Tempo Real: Oferecer recursos de mensagens em tempo real para que os membros do grupo possam se comunicar facilmente e assim discutir detalhes do passeio.
-4. Segurança: Promover a segurança dos ciclistas, fornecendo informações sobre as condições das rotas, alertas meteorológicos e dicas de segurança.
-5. Integração Social: Incentivar a interação social entre os membros do grupo, permitindo compartilhamento de fotos, conquistas pessoais e feedback sobre os passeios.
+* O desenvolvimento de um aplicativo para grupos de ciclistas, como o proposto neste projeto, é fundamentado em diversas necessidades e oportunidades que se apresentam na atualidade. Em muitas regiões, há comunidades ativas de ciclistas em busca de novas conexões, novas rotas e compartilhamento de experiências. Esse contexto revela uma lacuna a ser preenchida, na qual os ciclistas terão acesso a uma ferramenta que proporcionará maior facilidade em encontrar grupos próximos a eles. Além disso, o aplicativo será projetado com uma integração ampla com os usuários, permitindo personalização de perfis, contribuições com rotas e compartilhamento de experiências. É importante ressaltar que o ciclismo em grupo não apenas promove a saúde física, mas também oferece benefícios sociais, como a construção de amizades e a motivação mútua.
+Portanto, a escolha do tema do projeto é justificada pela oportunidade promover hábitos saudáveis e sociais, proporcionar uma experiência mais acessível aos usuários e potencialmente estabelecer uma comunidade vibrante em torno do ciclismo em grupo.
 
 ## Requisitos 
 
@@ -18,10 +15,6 @@ Atividade física e esportiva (ciclismo)
 4. Sistema de Notificações: Envio de notificações para lembretes de eventos, atualizações sobre novos passeios e mensagens de grupo.
 5. Avaliação e Feedback: Os usuários podem avaliar os passeios e fornecer feedback sobre a experiência, ajudando a melhorar futuros eventos.
 
-## Justificativa da Escolha
-
-* O desenvolvimento de um aplicativo para grupos de ciclistas, como o proposto neste projeto, é fundamentado em diversas necessidades e oportunidades que se apresentam na atualidade. Em muitas regiões, há comunidades ativas de ciclistas em busca de novas conexões, novas rotas e compartilhamento de experiências. Esse contexto revela uma lacuna a ser preenchida, na qual os ciclistas terão acesso a uma ferramenta que proporcionará maior facilidade em encontrar grupos próximos a eles. Além disso, o aplicativo será projetado com uma integração ampla com os usuários, permitindo personalização de perfis, contribuições com rotas e compartilhamento de experiências. É importante ressaltar que o ciclismo em grupo não apenas promove a saúde física, mas também oferece benefícios sociais, como a construção de amizades e a motivação mútua.
-Portanto, a escolha do tema do projeto é justificada pela oportunidade promover hábitos saudáveis e sociais, proporcionar uma experiência mais acessível aos usuários e potencialmente estabelecer uma comunidade vibrante em torno do ciclismo em grupo.
 
 ## Pesquisa de Reuso
 
