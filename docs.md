@@ -1,0 +1,33 @@
+# Requisitos Não Funcionais
+
+## Desempenho:
+
+* O tempo de carregamento das rotas e das informações dos grupos devem ser dentro de 1 minuto, mesmo em conexões de internet mais lentas.
+
+## Disponibilidade:
+
+* O aplicativo deve estar disponível em 99% do tempo, para que os ciclistas possam acessá-lo sempre que desejarem planejar ou participar de um passeio.
+* Deve ser implementado um sistema de backup e recuperação para minimizar o tempo de inatividade em caso de falhas.
+
+## Segurança:
+
+* Os dados dos usuários devem ser protegidos por medidas de segurança robustas para garantir a privacidade e a integridade das informações.
+* Deve ser implementada uma autenticação segura para proteger as contas dos usuários contra acesso não autorizado e usuários "fake".
+
+## Escalabilidade:
+
+* O sistema deve ser capaz de lidar com um aumento significativo no número de usuários e grupos de ciclismo sem comprometer o desempenho.
+
+## Compatibilidade:
+
+* O aplicativo deve ser compatível com uma ampla variedade de dispositivos móveis para garantir que os usuários possam acessá-lo independentemente do dispositivo que estão usando.
+
+## Facilidade de uso:
+
+* A interface do usuário deve ser intuitiva e fácil de usar, mesmo para ciclistas iniciantes ou menos experientes com tecnologia.
+* As funcionalidades, como a criação de grupos, a busca de rotas e a comunicação entre os membros do grupo, devem ser acessíveis com poucos cliques.
+
+## Manutenção:
+
+* Deve ser implementado um sistema de monitoramento para identificar e corrigir proativamente quaisquer problemas de desempenho, segurança ou disponibilidade.
+* As atualizações do software devem ser feitas de forma que ocupe 1% do uso da plataforma, para não impactar no acesso dos usuários.
