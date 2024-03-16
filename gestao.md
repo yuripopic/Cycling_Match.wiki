@@ -1,5 +1,7 @@
 # Modelo canva
 
+![Captura de tela 2024-03-16 130157](https://github.com/yuripopic/Cycling_Match/assets/85034429/94d8092b-f081-42a4-ab2c-469c45f810d3)
+
 # Itens de Configuração (IC's)
 
 ## Modelo MVC para Aplicação Móvel
