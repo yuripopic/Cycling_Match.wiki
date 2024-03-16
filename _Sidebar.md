@@ -18,7 +18,7 @@
 * [🤝 Conteúdo V&V](https://github.com/yuripopic/Cycling_Match/wiki/VeV)
 * [🤝 Processo de Versionamento](https://github.com/yuripopic/Cycling_Match/wiki/versionamento)
 
-## Definições de Projeto
+## Gestão de Configuração
 
 * [🤝 IOS/Atributos](https://github.com/yuripopic/Cycling_Match/wiki/ios_atributos)
 * [🤝 Organização do Repositório](https://github.com/yuripopic/Cycling_Match/wiki/repositorio)
