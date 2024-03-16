@@ -16,7 +16,6 @@
 * [🤝 Conteúdo de Gestão de Projeto](https://github.com/yuripopic/Cycling_Match/wiki/gestao)
 * [🤝 Documentos](https://github.com/yuripopic/Cycling_Match/wiki/docs)
 * [🤝 Conteúdo V&V](https://github.com/yuripopic/Cycling_Match/wiki/VeV)
-* [🤝 Processo de Versionamento](https://github.com/yuripopic/Cycling_Match/wiki/versionamento)
 
 ## Gestão de Configuração
 
