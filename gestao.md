@@ -1,9 +1,9 @@
 # Modelo canva
 
-#Itens de Configuração (ICS)
+# Itens de Configuração (ICS)
 
-#Sistema de Gestão de Configuração
+# Sistema de Gestão de Configuração
 
-#Controle de Alterações
+# Controle de Alterações
 
-#Controle de Versão
+# Controle de Versão
