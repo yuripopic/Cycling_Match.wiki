@@ -1,6 +1,6 @@
 # Modelo canva
 
-![Captura de tela 2024-03-16 130157](https://github.com/yuripopic/Cycling_Match/assets/85034429/94d8092b-f081-42a4-ab2c-469c45f810d3)
+<img width="358" alt="Captura de tela 2024-03-19 213327" src="https://github.com/yuripopic/Cycling_Match/assets/85034429/67580726-d6cc-4a74-aa60-72007f7b2932">
 
 # Itens de Configuração (IC's)
 
