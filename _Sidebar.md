@@ -13,7 +13,7 @@
 ## Definições de Projeto
 * [🤝 Conteúdo de Negócios](https://github.com/yuripopic/Cycling_Match/wiki/megocios)
 * [🤝 Diagramas](https://github.com/yuripopic/Cycling_Match/wiki/modelo)
-* [🤝 Conteúdo de Gestão de Projeto](https://github.com/yuripopic/Cycling_Match/wiki/gestao)
+* [🤝 Modelo Canva](https://github.com/yuripopic/Cycling_Match/wiki/gestao)
 * [🤝 Requisitos não Funcionais](https://github.com/yuripopic/Cycling_Match/wiki/docs)
 * [🤝 Itens de Configuração (IC's)](https://github.com/yuripopic/Cycling_Match/wiki/VeV)
 
