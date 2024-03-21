@@ -15,6 +15,10 @@
 ### Detalhamento de Tarefas
 
 ## Pesquisar grupo
+![Pesquisa grupo](https://github.com/yuripopic/Cycling_Match/assets/88105038/cecd2b4a-a662-496a-8639-4be99ea5e597)
+
+### Detalhamento de Tarefas
+
 
 ## Solicitar entrada
 
