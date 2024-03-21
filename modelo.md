@@ -10,7 +10,7 @@
 
 # Diagrama To Be 
 ## Criar grupo
-![Criar grupo](https://github.com/yuripopic/Cycling_Match/assets/88105038/7a02798b-ce1e-4e6e-aefd-bb3b3e6de57f)
+![Criar grupo](https://github.com/yuripopic/Cycling_Match/assets/88105038/f6f17f23-f275-4d94-9cff-3e44cca7e722)
 
 ### Detalhamento de Tarefas
 
