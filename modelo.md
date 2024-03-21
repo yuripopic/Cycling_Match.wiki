@@ -8,11 +8,19 @@
 2. Mostrar grupos com rotas perto do ciclista de acordo com sua localização;
 3. Promover uma maior segurança.
 
+
+***
+
+
 # Diagrama To Be 
 ## Criar grupo
 ![Criar grupo](https://github.com/yuripopic/Cycling_Match/assets/88105038/f6f17f23-f275-4d94-9cff-3e44cca7e722)
 
 ### Detalhamento de Tarefas
+
+
+***
+
 
 ## Pesquisar grupo
 ![Pesquisa grupo](https://github.com/yuripopic/Cycling_Match/assets/88105038/cecd2b4a-a662-496a-8639-4be99ea5e597)
@@ -20,11 +28,23 @@
 ### Detalhamento de Tarefas
 
 
+***
+
+
 ## Solicitar entrada
+
+### Detalhamento de Tarefas
+
+***
+
 
 ## Confirmar presença
 
 ### Detalhamento de Tarefas
+
+
+***
+
 
 # Especificação de Casos de Uso
 
