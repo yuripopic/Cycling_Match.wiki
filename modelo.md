@@ -32,6 +32,8 @@
 
 
 ## Solicitar entrada
+![Solicita entrada](https://github.com/yuripopic/Cycling_Match/assets/88105038/c40e8f68-5667-4d6a-93f2-3a9bbe9ce9be)
+
 
 ### Detalhamento de Tarefas
 
