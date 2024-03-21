@@ -13,3 +13,5 @@
 ## Detalhamento de Tarefas
 
 # Especificação de Casos de Uso
+
+![Captura de tela 2024-03-21 201221](https://github.com/yuripopic/Cycling_Match/assets/88105038/1fe47c00-565f-4d93-bd98-fbd6547522a8)
