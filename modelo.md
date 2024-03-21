@@ -1,6 +1,6 @@
 # Diagrama As Is
 
-![as is](https://github.com/yuripopic/Cycling_Match/assets/88105038/bcc6b332-4977-49a9-af46-efeb4a9b7460)
+![as is](https://github.com/yuripopic/Cycling_Match/assets/88105038/90702213-db2b-45d9-8157-e5e9511e31ee)
 
 ## Melhorias
 
