@@ -12,6 +12,8 @@
 ## Criar grupo
 ![Criar grupo](https://github.com/yuripopic/Cycling_Match/assets/88105038/7a02798b-ce1e-4e6e-aefd-bb3b3e6de57f)
 
+### Detalhamento de Tarefas
+
 ## Pesquisar grupo
 
 ## Solicitar entrada
