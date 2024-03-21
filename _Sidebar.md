@@ -15,7 +15,7 @@
 * [🤝 Diagramas](https://github.com/yuripopic/Cycling_Match/wiki/modelo)
 * [🤝 Modelo Canva](https://github.com/yuripopic/Cycling_Match/wiki/gestao)
 * [🤝 Requisitos não Funcionais](https://github.com/yuripopic/Cycling_Match/wiki/docs)
-* [🤝 Itens de Configuração (IC's)](https://github.com/yuripopic/Cycling_Match/wiki/VeV)
+* [🤝 Itens de Configuração (IC's)](https://github.com/yuripopic/Cycling_Match/wiki/ics)
 
 ## Gestão de Configuração
 
