@@ -15,7 +15,7 @@
 * [🤝 Diagramas](https://github.com/yuripopic/Cycling_Match/wiki/modelo)
 * [🤝 Conteúdo de Gestão de Projeto](https://github.com/yuripopic/Cycling_Match/wiki/gestao)
 * [🤝 Requisitos não Funcionais](https://github.com/yuripopic/Cycling_Match/wiki/docs)
-* [🤝 Conteúdo V&V](https://github.com/yuripopic/Cycling_Match/wiki/VeV)
+* [🤝 Itens de Configuração (IC's)](https://github.com/yuripopic/Cycling_Match/wiki/VeV)
 
 ## Gestão de Configuração
 
