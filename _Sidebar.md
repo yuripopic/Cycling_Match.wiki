@@ -14,7 +14,7 @@
 * [🤝 Conteúdo de Negócios](https://github.com/yuripopic/Cycling_Match/wiki/megocios)
 * [🤝 Conteúdo de Modelo](https://github.com/yuripopic/Cycling_Match/wiki/modelo)
 * [🤝 Conteúdo de Gestão de Projeto](https://github.com/yuripopic/Cycling_Match/wiki/gestao)
-* [🤝 Documentos](https://github.com/yuripopic/Cycling_Match/wiki/docs)
+* [🤝 Requisitos não Funcionais](https://github.com/yuripopic/Cycling_Match/wiki/docs)
 * [🤝 Conteúdo V&V](https://github.com/yuripopic/Cycling_Match/wiki/VeV)
 
 ## Gestão de Configuração
