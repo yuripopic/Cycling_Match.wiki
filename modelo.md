@@ -41,6 +41,7 @@
 
 
 ## Confirmar presença
+![Confirmar Presença](https://github.com/yuripopic/Cycling_Match/assets/88105038/f551d510-ac1a-43e1-b608-66791fddd723)
 
 ### Detalhamento de Tarefas
 
