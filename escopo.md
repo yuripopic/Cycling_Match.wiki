@@ -1,7 +1,7 @@
 # Modelo de histórias
 
 | Número | Caso de Uso                  | Descrição                                                                                                         |
-|--------|------------------------------|-------------------------------------------------------------------------------------------------------------------|
+|--------|
 | 1      | Criar Grupo                  | Como um usuário do Bycling Match, desejo criar um novo grupo de ciclistas para organizar passeios.               |
 |        |                              | Critérios de Aceitação:                                                                                          |
 |        |                              | - Deve ser possível fornecer um nome para o grupo.                                                               |
