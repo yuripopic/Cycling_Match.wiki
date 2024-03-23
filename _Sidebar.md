@@ -16,6 +16,7 @@
 * [🤝 Modelo Canva](https://github.com/yuripopic/Cycling_Match/wiki/gestao)
 * [🤝 Requisitos não Funcionais](https://github.com/yuripopic/Cycling_Match/wiki/docs)
 * [🤝 Itens de Configuração (IC's)](https://github.com/yuripopic/Cycling_Match/wiki/ics)
+* [🤝 Plano de Projeto: Escopo](https://github.com/yuripopic/Cycling_Match/wiki/escopo)
 
 ## Gestão de Configuração
 
