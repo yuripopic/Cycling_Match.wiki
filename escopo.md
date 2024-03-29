@@ -83,7 +83,6 @@
     <td>H1</td>
     <td>
       Criar Grupo: Como um usuário do Bycling Match, desejo criar um novo grupo de ciclistas para organizar passeios. <br>
-      <strong>Critérios de Aceitação:</strong> <br>
     </td>
     <td>Alta</td>
   </tr>
@@ -91,7 +90,6 @@
     <td>H2</td>
     <td>
       Pesquisar Grupo: Como um usuário do Bycling Match, desejo encontrar grupos de ciclistas para participar de passeios. <br>
-      <strong>Critérios de Aceitação:</strong> <br>
     </td>
     <td>Alta</td>
   </tr>
@@ -99,7 +97,6 @@
     <td>H3</td>
     <td>
       Solicitar Entrada no Grupo: Como um usuário do Bycling Match, desejo solicitar entrada em um grupo de ciclistas para participar de um passeio. <br>
-      <strong>Critérios de Aceitação:</strong> <br>
     </td>
     <td>Média</td>
   </tr>
@@ -107,7 +104,6 @@
     <td>H4</td>
     <td>
       Confirmar Presença no Passeio: Como um usuário do Bycling Match, desejo confirmar minha presença em um passeio organizado por um grupo. <br>
-      <strong>Critérios de Aceitação:</strong> <br>
     </td>
     <td>Média</td>
   </tr>
