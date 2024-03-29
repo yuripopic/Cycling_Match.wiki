@@ -23,6 +23,7 @@
 
 # Sistema de Gestão de Configuração
 
+
 # Controle de Alterações
 O controle de alterações desempenha um papel crucial no desenvolvimento do aplicativo, para garantir qualidade e adaptações contínua às necessidades. Este processo é fundamental para gerenciar as mudanças que ocorrem ao longo do ciclo de vida do projeto, desde a identificação inicial das necessidades até a implementação e avaliação das alterações propostas.
 
@@ -30,4 +31,16 @@ Esse controle começa identificando as demandas dos ciclistas e das oportunidade
 
 Após a aprovação do gerente, as alterações são passadas para o Tech Lead e o DEV implementar, seguindo as melhores práticas e padrões estabelecidos. Os testes são conduzidos para garantir que as alterações não contenham falhas ou afetem negativamente as funcionalidades do aplicativo. Além disso, todas as alterações são devidamente documentadas em nosso repositório do GitHub, garantindo transparência e rastreabilidade ao longo do desenvolvimento do aplicativo.
 
+
 # Controle de Versão
+**Versão atual: 1.0**
+
+O processo de versionamento também é fundamental no desenvolvimento do aplicativo, garantindo uma gestão eficaz das diferentes versões do software.
+
+Utilizaremos um sistema de controle de versão, como o Git, no qual o código-fonte e outros ativos do projeto são armazenados e gerenciados de maneira organizada em um repositório centralizado. Cada alteração feita no código é registrada como um commit, permitindo que os desenvolvedores acompanhem e revertam as mudanças conforme necessário.
+
+O GitHub também tem um papel importante neste processo, fornecendo uma plataforma online para hospedar repositórios Git e facilitar a colaboração entre os membros da equipe. Os desenvolvedores podem copiar repositórios existentes do GitHub para seus próprios computadores, fazer alterações localmente e, em seguida, fazer push dessas alterações de volta para o repositório remoto no GitHub.
+
+Um outro componente essencial do processo de versionamento é o Changelog, registrando os detalhes de alterações. Este documento fornece uma visão abrangente em cada versão do aplicativo, incluindo novas funcionalidades, correções de bugs e outras melhorias implementadas.
+
+Em conjunto, o processo de versionamento, aliado ao GitHub, garante que o desenvolvimento do aplicativo para grupos de ciclistas seja conduzido de maneira ordenada e controlada, facilitando a colaboração entre os membros da equipe e permitindo uma gestão eficiente das diferentes versões do software.
