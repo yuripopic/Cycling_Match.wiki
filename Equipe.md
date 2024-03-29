@@ -24,5 +24,7 @@
 </table>
 
 **Gerente do projeto -> Yuri**
+
 **Tech Lead -> Filipe**
+
 **DEV -> Lucas**
