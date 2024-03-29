@@ -17,8 +17,8 @@
       <td>22.121.053-7</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/gianmbraga">Gianpietro Malheiros Braga</a></td>
-      <td>22.121.054-5</td>
+      <td><a href="https://github.com/forgelucas">Lucas Forge Freo</a></td>
+      <td>22.121.081-8</td>
     </tr>
   </tbody>
 </table>
