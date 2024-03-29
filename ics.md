@@ -24,5 +24,10 @@
 # Sistema de Gestão de Configuração
 
 # Controle de Alterações
+O controle de alterações desempenha um papel crucial no desenvolvimento do aplicativo, para garantir qualidade e adaptações contínua às necessidades dos usuários. Este processo é fundamental para gerenciar as mudanças que ocorrem ao longo do ciclo de vida do projeto, desde a identificação inicial das necessidades até a implementação e avaliação das alterações propostas.
+
+Esse controle começa identificando as demandas dos ciclistas e das oportunidades de melhoria no aplicativo, através dos feedbacks fornecidos por eles. Cada proposta de alteração é rigidamente avaliação pela equipe, levando em consideração fatores como relevância, viabilidade técnica e impacto potencial sobre a experiência do ciclista.
+
+Após a aprovação feita pelo gerente das alterações , elas são passadas para o Tech Lead e o DEV implementar, seguindo as melhores práticas e padrões estabelecidos. Testes abrangentes são conduzidos para garantir que as alterações não introduzam falhas ou afetem negativamente a funcionalidade existente do aplicativo. Além disso, todas as alterações são devidamente documentadas em nosso repositório do GitHub, garantindo transparência e rastreabilidade ao longo do desenvolvimento do aplicativo.
 
 # Controle de Versão
