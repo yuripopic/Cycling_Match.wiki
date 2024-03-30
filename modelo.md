@@ -105,3 +105,33 @@ O ciclista deve estar logado na sua conta do Bycling Match.
 
 ### Pós-condições:
 O ciclista pode visualizar os detalhes dos grupos de passeio de bicicleta encontrados e decidir se deseja se inscrever em algum deles.
+
+## Solicitar entrada no grupo
+
+### Função:
+Permite aos ciclistas solicitar entrada em um passeio de bicicleta organizado por um grupo específico.
+
+### Atores:
+Ciclista registrado no aplicativo, Organizador do Grupo de Passeio.
+
+### Prioridade:
+Alta prioridade, pois é uma funcionalidade crucial para que os ciclistas possam participar dos passeios organizados pelos grupos.
+
+### Pré-condições:
+
+* O ciclista deve estar logado na sua conta do Bycling Match.
+* O ciclista deve ter encontrado um grupo e um passeio de bicicleta de seu interesse.
+### Fluxo Principal:
+
+* O ciclista visualiza os detalhes do passeio de bicicleta desejado dentro do grupo.
+* O aplicativo exibe uma opção para solicitar entrada no passeio.
+* O ciclista seleciona a opção para solicitar entrada.
+* O aplicativo envia a solicitação para o Organizador do Grupo de Passeio.
+* O Organizador do Grupo de Passeio recebe a solicitação e pode revisá-la.
+* O Organizador do Grupo de Passeio decide aprovar ou rejeitar a solicitação.
+* Se a solicitação for aprovada, o ciclista recebe uma notificação confirmando sua entrada no passeio.
+* Se a solicitação for rejeitada, o ciclista recebe uma notificação informando que sua solicitação foi negada.
+### Pós-condições:
+
+* Se a solicitação for aprovada, o ciclista está registrado para participar do passeio de bicicleta.
+* Se a solicitação for rejeitada, o ciclista não está registrado para participar do passeio de bicicleta e pode procurar outros passeios disponíveis.
