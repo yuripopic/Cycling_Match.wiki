@@ -30,28 +30,28 @@
   </thead>
   <tbody>
     <tr>
-      <td>Tarefa 1</td>
+      <td>1</td>
       <td>Criar grupo para ciclistas</td>
       <td>Login no CyclingMatch</td>
       <td>Organizador acessa a seção "Criar Passeio" no menu principal.</td>
       <td>Solicitação de acesso ao formulário para criar o grupo</td>
     </tr>
     <tr>
-      <td>Tarefa 2</td>
+      <td>2</td>
       <td>Preencher informações do passeio</td>
       <td>Sistema exibe um formulário para inserção dos detalhes do passeio</td>
       <td>O organizador preenche as informações do novo grupo (título, descrição, localização, data, hora)</td>
       <td>Formulário preenchido para verificação</td>
     </tr>
     <tr>
-      <td>Tarefa 3</td>
+      <td>3</td>
       <td>Verificar informações</td>
       <td>Detalhes do passeio (título, descrição, localização, data, hora)</td>
       <td>O sistema do CyclingMatch verifica as informações</td>
       <td>Confirmação de que o passeio foi criado com sucesso.</td>
     </tr>
     <tr>
-      <td>Tarefa 4</td>
+      <td>4</td>
       <td>Grupo criado</td>
       <td>Confirmação da criação do grupo de passeio</td>
       <td>O organizador recebe a confirmação da criação do grupo</td>
