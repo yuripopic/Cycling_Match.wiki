@@ -50,8 +50,16 @@
       <td>O sistema do CyclingMatch verifica as informações</td>
       <td>Confirmação de que o passeio foi criado com sucesso.</td>
     </tr>
+    <tr>
+      <td>Tarefa 4</td>
+      <td>Grupo criado</td>
+      <td>Confirmação da criação do grupo de passeio</td>
+      <td>O organizador recebe a confirmação da criação do grupo</td>
+      <td>Passeio criado</td>
+    </tr>
   </tbody>
 </table>
+
 ***
 
 
