@@ -53,3 +53,27 @@
 
 ![Casos de uso](https://github.com/yuripopic/Cycling_Match/assets/88105038/e7ba6dd3-4048-4ddf-b9af-75da4595251b)
 
+## Criar Grupo
+Caso de Uso: Criar Passeio de Bicicleta
+
+### Função:
+Permite aos usuários criar um novo passeio de bicicleta e definir os detalhes relevantes, como localização, data, hora e descrição.
+
+### Atores:
+Usuário registrado no aplicativo.
+
+### Prioridade:
+Alta prioridade, pois é uma funcionalidade central do aplicativo.
+
+### Pré-condições:
+
+O usuário deve estar logado na sua conta do Bycling Match.
+O aplicativo deve ter acesso à localização do usuário (se necessário para definir a rota do passeio).
+
+### Fluxo Principal:
+
+O usuário acessa a seção "Criar Passeio" no menu principal do aplicativo.
+O aplicativo exibe um formulário para inserção dos detalhes do passeio, como título, descrição, localização, data e hora.
+O usuário preenche os campos do formulário.
+O usuário confirma os detalhes e seleciona a opção para criar o passeio.
+O aplicativo salva as informações do passeio no banco de dados.
