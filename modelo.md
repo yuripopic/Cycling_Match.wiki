@@ -135,3 +135,40 @@ Alta prioridade, pois é uma funcionalidade crucial para que os ciclistas possam
 
 * Se a solicitação for aprovada, o ciclista está registrado para participar do passeio de bicicleta.
 * Se a solicitação for rejeitada, o ciclista não está registrado para participar do passeio de bicicleta e pode procurar outros passeios disponíveis.
+
+## Confirmar passeio/presença
+
+### Função:
+Permite ao Organizador do Grupo de Passeio confirmar a realização de um passeio planejado e aos ciclistas confirmarem suas presenças neste passeio.
+
+### Atores:
+Organizador do Grupo de Passeio, Ciclista registrado no aplicativo.
+
+### Prioridade:
+Alta prioridade, pois é essencial para garantir a organização e a participação adequada nos passeios de bicicleta.
+
+### Pré-condições:
+
+* O Organizador do Grupo de Passeio deve estar logado na sua conta do Bycling Match.
+* Os ciclistas interessados devem ter solicitado entrada no passeio.
+### Fluxo Principal: Organizador do Grupo de Passeio:
+
+* O Organizador do Grupo de Passeio acessa a seção de gerenciamento de passeios.
+* O aplicativo exibe uma lista dos passeios planejados pelo grupo, incluindo os que têm solicitações pendentes de confirmação.
+* O Organizador do Grupo de Passeio seleciona o passeio desejado para confirmar.
+* O Organizador do Grupo de Passeio revisa as solicitações pendentes de entrada no passeio.
+* O Organizador do Grupo de Passeio aprova as solicitações apropriadas.
+* O Organizador do Grupo de Passeio confirma a realização do passeio.
+* O aplicativo notifica os ciclistas aprovados sobre a confirmação do passeio.
+### Fluxo Principal: Ciclista:
+
+* O ciclista recebe uma notificação informando que sua solicitação para participar de um passeio foi aprovada.
+* O ciclista acessa a seção de passeios confirmados no aplicativo.
+* O aplicativo exibe uma lista dos passeios de bicicleta confirmados em que o ciclista está inscrito.
+* O ciclista seleciona o passeio desejado para confirmar sua presença.
+* O ciclista confirma sua presença no passeio.
+* O aplicativo registra a presença do ciclista no passeio confirmado.
+### Pós-condições:
+
+O passeio de bicicleta é confirmado pelo Organizador do Grupo de Passeio.
+Os ciclistas confirmam suas presenças nos passeios de bicicleta confirmados.
