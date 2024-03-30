@@ -76,3 +76,31 @@ O aplicativo exibe um formulário para inserção dos detalhes do passeio, como 
 O Organizador preenche os campos do formulário.
 O Organizador confirma os detalhes e seleciona a opção para criar o passeio.
 O aplicativo salva as informações do passeio no banco de dados.
+
+### Pós-condições:
+Um novo passeio de bicicleta é criado e exibido na lista de passeios disponíveis para os usuários se inscreverem.
+
+## Pesquisar grupo
+### Função:
+Permite aos ciclistas pesquisar por grupos de passeio de bicicleta com base em critérios específicos, como localização, data, nível de dificuldade, ou interesses compartilhados.
+
+### Atores:
+Ciclista registrado no aplicativo.
+
+### Prioridade:
+Alta prioridade, pois é uma funcionalidade essencial para conectar os ciclistas com grupos de passeio relevantes.
+
+### Pré-condições:
+
+O ciclista deve estar logado na sua conta do Bycling Match.
+Fluxo Principal:
+
+O ciclista acessa a seção "Pesquisar Grupos" no menu principal do aplicativo.
+O aplicativo exibe um formulário de pesquisa com campos para inserir critérios de busca, como localização, data, nível de dificuldade, ou interesses compartilhados.
+O ciclista preenche os campos de busca de acordo com suas preferências.
+O ciclista confirma os critérios de busca e seleciona a opção para iniciar a pesquisa.
+O aplicativo retorna uma lista de grupos de passeio de bicicleta que correspondem aos critérios de busca fornecidos.
+O ciclista examina os resultados da pesquisa e seleciona um grupo de interesse para ver mais detalhes.
+
+### Pós-condições:
+O ciclista pode visualizar os detalhes dos grupos de passeio de bicicleta encontrados e decidir se deseja se inscrever em algum deles.
