@@ -45,7 +45,7 @@
     </tr>
     <tr>
       <td>3</td>
-      <td>Verificar informações</td>
+      <td>Verifica informações</td>
       <td>Detalhes do passeio (título, descrição, localização, data, hora)</td>
       <td>O sistema do CyclingMatch verifica as informações</td>
       <td>Confirmação de que o passeio foi criado com sucesso.</td>
@@ -55,7 +55,7 @@
       <td>Grupo criado</td>
       <td>Confirmação da criação do grupo de passeio</td>
       <td>O organizador recebe a confirmação da criação do grupo</td>
-      <td>Passeio criado</td>
+      <td>Grupo criado</td>
     </tr>
   </tbody>
 </table>
