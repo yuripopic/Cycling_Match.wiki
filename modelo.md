@@ -93,7 +93,8 @@ Alta prioridade, pois é uma funcionalidade essencial para conectar os ciclistas
 ### Pré-condições:
 
 O ciclista deve estar logado na sua conta do Bycling Match.
-Fluxo Principal:
+
+###Fluxo Principal:
 
 O ciclista acessa a seção "Pesquisar Grupos" no menu principal do aplicativo.
 O aplicativo exibe um formulário de pesquisa com campos para inserir critérios de busca, como localização, data, nível de dificuldade, ou interesses compartilhados.
