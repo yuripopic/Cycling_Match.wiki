@@ -103,13 +103,6 @@
     <td>O ciclista seleciona um grupo específico com base nas informações fornecidas, indicando sua escolha de participação.</td>
     <td>Confirmação da escolha do grupo.</td>
   </tr>
-  <tr>
-    <td>5</td>
-    <td>Solicitar entrada no grupo</td>
-    <td>Confirmação da escolha do grupo</td>
-    <td>O ciclista solicita formalmente a entrada no grupo selecionado, aguardando aprovação do organizador do grupo.</td>
-    <td>Solicitação de entrada enviada ao organizador do grupo.</td>
-  </tr>
 </table>
 
 
