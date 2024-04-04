@@ -252,7 +252,7 @@
 
 # Especificação de Casos de Uso
 
-![Casos de uso](https://github.com/yuripopic/Cycling_Match/assets/88105038/e7ba6dd3-4048-4ddf-b9af-75da4595251b)
+![Casos de uso](https://github.com/yuripopic/Cycling_Match/assets/88105038/93ea60d2-f665-451b-88a6-430133b85a6d)
 
 # Especificações do Bycling Match
 
