@@ -175,7 +175,79 @@
 ### Detalhamento de Tarefas
 
 
-***
+<table>
+  <tr>
+    <th>Tarefa</th>
+    <th>Nome da Tarefa</th>
+    <th>Dados de Entrada</th>
+    <th>Detalhamento</th>
+    <th>Dados de Saída</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Confirmar o passeio</td>
+    <td>Confirmação do passeio</td>
+    <td>O organizador confirma que o passeio está ocorrendo.</td>
+    <td>Confirmação do passeio registrada.</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>Notifica o ciclista</td>
+    <td>Confirmação do passeio</td>
+    <td>O CyclingMatch envia uma notificação ao ciclista informando sobre o passeio confirmado.</td>
+    <td>Notificação enviada ao ciclista.</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>Verifica informações do passeio</td>
+    <td>Informações do passeio</td>
+    <td>O ciclista verifica as informações detalhadas do passeio antes de confirmar a presença.</td>
+    <td>Informações do passeio verificadas.</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>Confirma a presença</td>
+    <td>Informações do passeio</td>
+    <td>O ciclista confirma sua presença no passeio.</td>
+    <td>Presença confirmada pelo ciclista.</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td>Presença não confirmada</td>
+    <td>Informações do passeio</td>
+    <td>O CyclingMatch remove o ciclista da lista de confirmados e encerra o fluxo.</td>
+    <td>Ciclista removido da lista de confirmados.</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td>Presença confirmada</td>
+    <td>Informações do passeio</td>
+    <td>O CyclingMatch inclui o ciclista na lista de confirmados.</td>
+    <td>Ciclista incluído na lista de confirmados.</td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td>Notifica o organizador</td>
+    <td>Informações do passeio</td>
+    <td>O CyclingMatch envia uma notificação ao organizador informando sobre a presença confirmada do ciclista.</td>
+    <td>Notificação enviada ao organizador.</td>
+  </tr>
+  <tr>
+    <td>8</td>
+    <td>Inclui na lista de confirmados</td>
+    <td>Informações do passeio</td>
+    <td>O CyclingMatch atualiza a lista de confirmados com a presença do ciclista.</td>
+    <td>Ciclista incluído na lista de confirmados.</td>
+  </tr>
+  <tr>
+    <td>9</td>
+    <td>Realiza o passeio</td>
+    <td>Informações do passeio</td>
+    <td>O ciclista participa do passeio confirmado.</td>
+    <td>Passeio realizado pelo ciclista.</td>
+  </tr>
+</table>
+
 
 
 # Especificação de Casos de Uso
