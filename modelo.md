@@ -212,35 +212,35 @@
     <td>Presença confirmada pelo ciclista.</td>
   </tr>
   <tr>
-    <td>5</td>
+    <td>5.1</td>
     <td>Presença não confirmada</td>
     <td>Informações do passeio</td>
     <td>O CyclingMatch remove o ciclista da lista de confirmados e encerra o fluxo.</td>
     <td>Ciclista removido da lista de confirmados.</td>
   </tr>
   <tr>
-    <td>6</td>
+    <td>5.2</td>
     <td>Presença confirmada</td>
     <td>Informações do passeio</td>
     <td>O CyclingMatch inclui o ciclista na lista de confirmados.</td>
     <td>Ciclista incluído na lista de confirmados.</td>
   </tr>
   <tr>
-    <td>7</td>
+    <td>6</td>
     <td>Notifica o organizador</td>
     <td>Informações do passeio</td>
     <td>O CyclingMatch envia uma notificação ao organizador informando sobre a presença confirmada do ciclista.</td>
     <td>Notificação enviada ao organizador.</td>
   </tr>
   <tr>
-    <td>8</td>
+    <td>7</td>
     <td>Inclui na lista de confirmados</td>
     <td>Informações do passeio</td>
     <td>O CyclingMatch atualiza a lista de confirmados com a presença do ciclista.</td>
     <td>Ciclista incluído na lista de confirmados.</td>
   </tr>
   <tr>
-    <td>9</td>
+    <td>8</td>
     <td>Realiza o passeio</td>
     <td>Informações do passeio</td>
     <td>O ciclista participa do passeio confirmado.</td>
