@@ -122,7 +122,51 @@
 
 ### Detalhamento de Tarefas
 
-***
+<table>
+  <tr>
+    <th>Tarefa</th>
+    <th>Nome da Tarefa</th>
+    <th>Dados de Entrada</th>
+    <th>Detalhamento</th>
+    <th>Dados de Saída</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Solicita entrada</td>
+    <td>Confirmação da escolha do grupo</td>
+    <td>O ciclista solicita formalmente a entrada no grupo selecionado.</td>
+    <td>Solicitação de entrada enviada ao organizador do grupo.</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>Solicita ao ciclista a verificação do perfil</td>
+    <td>Solicitação de entrada do ciclista</td>
+    <td>O CyclingMatch envia uma notificação ao ciclista solicitando a verificação do perfil antes de enviar a solicitação de entrada ao organizador do grupo.</td>
+    <td>Notificação de verificação de perfil enviada ao ciclista.</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>Realiza verificação</td>
+    <td>Notificação de verificação de perfil</td>
+    <td>O ciclista realiza a verificação do perfil conforme solicitado pelo CyclingMatch.</td>
+    <td>Verificação de perfil concluída.</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>Recebe informações com a solicitação do ciclista</td>
+    <td>Solicitação de entrada do ciclista</td>
+    <td>O organizador do grupo recebe a solicitação de entrada do ciclista, juntamente com as informações de perfil verificadas.</td>
+    <td>Notificação de solicitação de entrada recebida.</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td>Aprova entrada</td>
+    <td>Notificação de solicitação de entrada recebida</td>
+    <td>O organizador do grupo revisa a solicitação de entrada e decide aprovar ou rejeitar.</td>
+    <td>Aprovação de entrada enviada ao ciclista.</td>
+  </tr>
+</table>
+
 
 
 ## Confirmar presença
