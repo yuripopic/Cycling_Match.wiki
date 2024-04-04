@@ -67,6 +67,50 @@
 ![Pesquisa grupo](https://github.com/yuripopic/Cycling_Match/assets/88105038/cecd2b4a-a662-496a-8639-4be99ea5e597)
 
 ### Detalhamento de Tarefas
+<table>
+  <tr>
+    <th>Tarefa</th>
+    <th>Nome</th>
+    <th>Dados de Entrada</th>
+    <th>Detalhamento</th>
+    <th>Dados de Saída</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Pesquisar por grupos disponíveis</td>
+    <td>Localização atual do ciclista</td>
+    <td>O ciclista abre o aplicativo CyclingMatch e acessa a função de pesquisa de grupos disponíveis. O aplicativo utiliza a localização atual do ciclista para encontrar grupos de ciclistas nas proximidades.</td>
+    <td>Lista de grupos disponíveis próximos à localização do ciclista.</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>Retornar grupos mais próximos ao ciclista</td>
+    <td>Lista de grupos disponíveis, Localização atual do ciclista</td>
+    <td>O CyclingMatch processa a lista de grupos disponíveis e a localização atual do ciclista para determinar os grupos mais próximos. Ele realiza cálculos de distância e classifica os grupos com base na proximidade.</td>
+    <td>Lista de grupos classificados por proximidade ao ciclista.</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>Verificar informações dos grupos</td>
+    <td>Lista de grupos classificados por proximidade ao ciclista</td>
+    <td>O ciclista revisa as informações dos grupos, incluindo descrição, rota planejada, nível de dificuldade, horário de partida, número de membros, etc., para decidir qual grupo deseja se juntar.</td>
+    <td>Informações detalhadas do grupo selecionado.</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>Escolher grupo</td>
+    <td>Informações detalhadas do grupo selecionado</td>
+    <td>O ciclista seleciona um grupo específico com base nas informações fornecidas, indicando sua escolha de participação.</td>
+    <td>Confirmação da escolha do grupo.</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td>Solicitar entrada no grupo</td>
+    <td>Confirmação da escolha do grupo</td>
+    <td>O ciclista solicita formalmente a entrada no grupo selecionado, aguardando aprovação do organizador do grupo.</td>
+    <td>Solicitação de entrada enviada ao organizador do grupo.</td>
+  </tr>
+</table>
 
 
 ***
