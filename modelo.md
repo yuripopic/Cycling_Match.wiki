@@ -274,8 +274,8 @@
 - **Pré-condições:** Ciclista logado na sua conta do Bycling Match.
 - **Fluxo Principal:**
   1. Ciclista acessa "Pesquisar Grupos".
-  2. Preenche critérios de busca.
-  3. Confirma e inicia a pesquisa.
+  2. Ciclista Preenche critérios de busca.
+  3. CyclingMatch confirma as informações e inicia a busca pelas opções de passeio mais relevantes, seguindo os critérios desejados pelo ciclista.
 - **Pós-condições:** Ciclista pode visualizar detalhes dos grupos encontrados.
 
 ## Solicitar entrada no grupo
