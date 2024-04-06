@@ -12,6 +12,7 @@
 * [🤝 Requisitos não Funcionais](https://github.com/yuripopic/Cycling_Match/wiki/docs)
 * [🤝 Itens de Configuração (IC's)](https://github.com/yuripopic/Cycling_Match/wiki/ics)
 * [🤝 Plano de Projeto: Escopo/Backlog](https://github.com/yuripopic/Cycling_Match/wiki/escopo)
+* [🤝 Estimativas](https://github.com/yuripopic/Cycling_Match/wiki/estimativas)
 
 ## Análises de Mercado
 * [💵 Financeira](https://github.com/yuripopic/Cycling_Match/wiki/Financeira)
