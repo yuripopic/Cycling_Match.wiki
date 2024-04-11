@@ -247,13 +247,13 @@
 
 ![Casos de uso](https://github.com/yuripopic/Cycling_Match/assets/88105038/73bb1a7c-7698-479a-a28f-38b1556e07fa)
 
-# Especificações do Bycling Match
+# Especificações do Cycling Match
 
 ## Criar Grupo
 - **Função:** Permite aos organizadores criar um novo passeio de bicicleta com detalhes como localização, data e hora.
 - **Atores:** Organizador registrado no aplicativo.
 - **Prioridade:** Alta prioridade.
-- **Pré-condições:** Organizador logado na sua conta do Bycling Match.
+- **Pré-condições:** Organizador logado na sua conta do Cycling Match.
 - **Pós-condições:** Novo passeio é criado e exibido na lista.
 
 - **Fluxo Principal (Grupo aprovado):**
@@ -283,7 +283,7 @@
 - **Função:** Permite aos ciclistas encontrar grupos de passeio de bicicleta.
 - **Atores:** Ciclista registrado no aplicativo.
 - **Prioridade:** Alta prioridade.
-- **Pré-condições:** Ciclista logado na sua conta do Bycling Match.
+- **Pré-condições:** Ciclista logado na sua conta do Cycling Match.
 - **Pós-condições:** Ciclista pode visualizar detalhes dos grupos encontrados.
 - **Fluxo Principal (Grupo escolhido):**
 ```
@@ -341,7 +341,7 @@
   3. Ciclista verifica informações novamente antes de confirmar presença
   4. Ciclista confirma a presença
   5. Sistema notifica organizador 
-  6. Sistema inclui o Ciclista na lista de confirmaos
+  6. Sistema inclui o Ciclista na lista de confirmados
 ```
 
 - **Fluxo alternativo (Presença não confirmada):**
