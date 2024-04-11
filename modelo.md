@@ -254,10 +254,25 @@
 - **Atores:** Organizador registrado no aplicativo.
 - **Prioridade:** Alta prioridade.
 - **Pré-condições:** Organizador logado na sua conta do Bycling Match.
-- **Fluxo Principal:**
-  1. Organizador acessa "Criar Passeio".
-  2. Preenche detalhes no formulário.
-  3. Confirma e cria o passeio.
+- **Fluxo Principal(grupo aprovado):**
+1. Organizador cria o grupo para ciclistas
+2. Organizador preenche as informações do passeio
+3. Sistema verifica as informações 
+3.1. Sistema aprova criação 
+4. Organizador recebe aprovação
+5. Grupo é criado
+
+- **Fluxo Alternativo (grupo negada):**
+1. Organizador cria o grupo para ciclistas
+2. Organizador preenche as informações do passeio
+3. Sistema verifica as informações 
+3.1. Sistema reprova criação 
+4. Organizador revisa as informações e faz ajustes necessários
+5. Sistema verifica novamente as informações corrigidas
+5.1. Sistema aprova criação
+6. Organizador recebe aprovação
+7. Grupo é criado
+
 - **Pós-condições:** Novo passeio é criado e exibido na lista.
 
 ## Pesquisar Grupo
