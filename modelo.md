@@ -256,7 +256,7 @@
 - **Pré-condições:** Organizador logado na sua conta do Bycling Match.
 - **Pós-condições:** Novo passeio é criado e exibido na lista.
 
-- **Fluxo Principal(grupo aprovado):**
+- **Fluxo Principal(Grupo aprovado):**
 ```
 1. Organizador cria o grupo para ciclistas
 2. Organizador preenche as informações do passeio
@@ -266,7 +266,7 @@
 5. Grupo é criado
 ```
 
-- **Fluxo Alternativo (grupo negada):**
+- **Fluxo Alternativo(Grupo negada):**
 ```
   1. Organizador cria o grupo para ciclistas
   2. Organizador preenche as informações do passeio
@@ -299,7 +299,7 @@
 - **Pré-condições:** Ciclista logado, encontrou grupo e passeio de interesse.
 - **Pós-condições:** Ciclista é registrado para o passeio se aprovado.
 
-**- **Fluxo Principal(Ciclista é aprovado no grupo):**
+- **Fluxo Principal(Ciclista é aprovado no grupo):**
 ```
   1. Ciclista solicita entrada em um grupo
   2. Sistema solicita verificação de perfil ao Ciclista
@@ -309,7 +309,7 @@
   6. Organizador aprova a entrada
 ```
 
-**- **Fluxo alternativo 1(Verificação de perfil do ciclista é negado):**
+- **Fluxo alternativo 1(Verificação de perfil do ciclista é negado):**
 ```
   1. Ciclista solicita entrada em um grupo
   2. Sistema solicita verificação de perfil ao Ciclista
@@ -317,7 +317,7 @@
   4. sistema não aprova verificação
 ```
 
-**- **Fluxo alternativo 2(Organizador nega entrada do Ciclista no grupo):**
+- **Fluxo alternativo 2(Organizador nega entrada do Ciclista no grupo):**
 ```
   1. Ciclista solicita entrada em um grupo
   2. Sistema solicita verificação de perfil ao Ciclista
@@ -334,7 +334,7 @@
 - **Prioridade:** Alta prioridade.
 - **Pré-condições:** Organizador logado, ciclistas solicitaram entrada no passeio.
 - **Pós-condições:** Passeio é confirmado e presença dos ciclistas registrada.
-**- **Fluxo Principal(presença confirmada):**
+- **Fluxo Principal(Presença confirmada):**
 ```
   1. Organizador confirma passeio
   2. Sistema notifica ciclista
@@ -344,7 +344,7 @@
   6. Sistema inclui o Ciclista na lista de confirmaos
 ```
 
-**- **Fluxo alternativo (presença não confirmada):**
+- **Fluxo alternativo(Presença não confirmada):**
 ```
   1. Organizador confirma passeio
   2. Sistema notifica ciclista
