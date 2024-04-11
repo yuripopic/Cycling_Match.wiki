@@ -254,6 +254,7 @@
 - **Atores:** Organizador registrado no aplicativo.
 - **Prioridade:** Alta prioridade.
 - **Pré-condições:** Organizador logado na sua conta do Bycling Match.
+- **Pós-condições:** Novo passeio é criado e exibido na lista.
 
 - **Fluxo Principal(grupo aprovado):**
 ```
@@ -278,36 +279,35 @@
 7. Grupo é criado
 ```
 
-- **Pós-condições:** Novo passeio é criado e exibido na lista.
-
 ## Pesquisar Grupo
 - **Função:** Permite aos ciclistas encontrar grupos de passeio de bicicleta.
 - **Atores:** Ciclista registrado no aplicativo.
 - **Prioridade:** Alta prioridade.
 - **Pré-condições:** Ciclista logado na sua conta do Bycling Match.
+- **Pós-condições:** Ciclista pode visualizar detalhes dos grupos encontrados.
 - **Fluxo Principal:**
   1. Ciclista acessa "Pesquisar Grupos".
   2. Ciclista Preenche critérios de busca.
   3. CyclingMatch confirma as informações e inicia a busca pelas opções de passeio mais relevantes, seguindo os critérios desejados pelo ciclista.
-- **Pós-condições:** Ciclista pode visualizar detalhes dos grupos encontrados.
 
 ## Solicitar entrada no grupo
 - **Função:** Permite aos ciclistas solicitar entrada em passeios de bicicleta.
 - **Atores:** Ciclista, Organizador do Grupo de Passeio.
 - **Prioridade:** Alta prioridade.
 - **Pré-condições:** Ciclista logado, encontrou grupo e passeio de interesse.
+- **Pós-condições:** Ciclista é registrado para o passeio se aprovado.
 - **Fluxo Principal:**
   1. Ciclista solicita entrada.
   2. Organizador revisa e aprova/rejeita solicitação.
-- **Pós-condições:** Ciclista é registrado para o passeio se aprovado.
 
 ## Confirmar passeio/presença
 - **Função:** Permite ao Organizador confirmar um passeio e aos ciclistas confirmarem presença.
 - **Atores:** Organizador, Ciclista.
 - **Prioridade:** Alta prioridade.
 - **Pré-condições:** Organizador logado, ciclistas solicitaram entrada no passeio.
+- **Pós-condições:** Passeio é confirmado e presença dos ciclistas registrada.
 - **Fluxo Principal:**
   1. Organizador confirma o passeio.
   2. Ciclistas confirmam presença.
-- **Pós-condições:** Passeio é confirmado e presença dos ciclistas registrada.
+
 
