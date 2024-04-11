@@ -268,15 +268,15 @@
 
 - **Fluxo Alternativo (grupo negada):**
 ```
-1. Organizador cria o grupo para ciclistas
-2. Organizador preenche as informações do passeio
-3. Sistema verifica as informações 
-3.1. Sistema reprova criação 
-4. Organizador revisa as informações e faz ajustes necessários
-5. Sistema verifica novamente as informações corrigidas
-5.1. Sistema aprova criação
-6. Organizador recebe aprovação
-7. Grupo é criado
+  1. Organizador cria o grupo para ciclistas
+  2. Organizador preenche as informações do passeio
+  3. Sistema verifica as informações 
+  3.1. Sistema reprova criação 
+  4. Organizador revisa as informações e faz ajustes necessários
+  5. Sistema verifica novamente as informações corrigidas
+  5.1. Sistema aprova criação
+  6. Organizador recebe aprovação
+  7. Grupo é criado
 ```
 
 ## Pesquisar Grupo
@@ -286,19 +286,47 @@
 - **Pré-condições:** Ciclista logado na sua conta do Bycling Match.
 - **Pós-condições:** Ciclista pode visualizar detalhes dos grupos encontrados.
 - **Fluxo Principal:**
-  1. Ciclista acessa "Pesquisar Grupos".
-  2. Ciclista Preenche critérios de busca.
-  3. CyclingMatch confirma as informações e inicia a busca pelas opções de passeio mais relevantes, seguindo os critérios desejados pelo ciclista.
-
+```
+  1. Ciclista pesquisa por grupos disponíveis
+  2 Sistema retorna grupos mais próximos do ciclista
+  3. Ciclista verifica informações dos grupos
+  4. Escolhe grupo
+```
 ## Solicitar entrada no grupo
 - **Função:** Permite aos ciclistas solicitar entrada em passeios de bicicleta.
 - **Atores:** Ciclista, Organizador do Grupo de Passeio.
 - **Prioridade:** Alta prioridade.
 - **Pré-condições:** Ciclista logado, encontrou grupo e passeio de interesse.
 - **Pós-condições:** Ciclista é registrado para o passeio se aprovado.
-- **Fluxo Principal:**
-  1. Ciclista solicita entrada.
-  2. Organizador revisa e aprova/rejeita solicitação.
+
+**- **Fluxo Principal(Ciclista é aprovado no grupo):**
+```
+  1. Ciclista solicita entrada em um grupo
+  2. Sistema solicita verificação de perfil ao Ciclista
+  3. Ciclista realiza verificação
+  4. sistema aprova verificação
+  5. Organizador recebe solicitação 
+  6. Organizador aprova a entrada
+```
+
+**- **Fluxo alternativo 1(Verificação de perfil do ciclista é negado):**
+```
+  1. Ciclista solicita entrada em um grupo
+  2. Sistema solicita verificação de perfil ao Ciclista
+  3. Ciclista realiza verificação
+  4. sistema não aprova verificação
+```
+
+**- **Fluxo alternativo 2(Organizador nega entrada do Ciclista no grupo):**
+```
+  1. Ciclista solicita entrada em um grupo
+  2. Sistema solicita verificação de perfil ao Ciclista
+  3. Ciclista realiza verificação
+  4. sistema aprova verificação
+  5. Organizador recebe solicitação 
+  6. Organizador não aprova a entrada
+  7. Ciclista solicita entrada de novo no mesmo ou em outro grupo
+```
 
 ## Confirmar passeio/presença
 - **Função:** Permite ao Organizador confirmar um passeio e aos ciclistas confirmarem presença.
@@ -306,8 +334,23 @@
 - **Prioridade:** Alta prioridade.
 - **Pré-condições:** Organizador logado, ciclistas solicitaram entrada no passeio.
 - **Pós-condições:** Passeio é confirmado e presença dos ciclistas registrada.
-- **Fluxo Principal:**
-  1. Organizador confirma o passeio.
-  2. Ciclistas confirmam presença.
+**- **Fluxo Principal(presença confirmada):**
+```
+  1. Organizador confirma passeio
+  2. Sistema notifica ciclista
+  3. Ciclista verifica informações novamente antes de confirmar presença
+  4. Ciclista confirma a presença
+  5. Sistema notifica organizador 
+  6. Sistema inclui o Ciclista na lista de confirmaos
+```
 
+**- **Fluxo alternativo (presença não confirmada):**
+```
+  1. Organizador confirma passeio
+  2. Sistema notifica ciclista
+  3. Ciclista verifica informações novamente antes de confirmar presença
+  4. Ciclista não confirma a presença
+  5. Sistema notifica organizador 
+  6. Sistema retira ciclista da lista
+```
 
