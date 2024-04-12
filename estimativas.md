@@ -9,5 +9,30 @@
 | Total                | 14                | 12                | 9         | 11                  | 46         | 46  | 23  | 29,39|
 
 
+### Legendas dos Itens:
+
+- **UC1: Criar grupo**
+  - **Tipo de interação**: Outro sistema acessado interagindo através da rede. (TCP/IP)
+  - **Regras de negócio**: Mais de três.
+  - **Entidades**: Grupo, Ciclista, Informações do passeio
+  - **Tipo de manipulação**: Criar, Atualizar
+
+- **UC2: Pesquisar grupo**
+  - **Tipo de interação**: Um usuário interagindo através de interface gráfica.
+  - **Regras de negócio**: Mais de três.
+  - **Entidades**: Grupo, Ciclista, Informações do grupo
+  - **Tipo de manipulação**: Ler, Excluir
+
+- **UC3: Solicitar entrada**
+  - **Tipo de interação**: Um usuário interagindo através de interface gráfica.
+  - **Regras de negócio**: Mais de três.
+  - **Entidades**: Ciclista, Perfil
+  - **Tipo de manipulação**: Criar
+
+- **UC4: Confirmar presença**
+  - **Tipo de interação**: Um usuário interagindo através de interface gráfica.
+  - **Regras de negócio**: Mais de três.
+  - **Entidades**: Ciclista, Notificação, Informações do passeio, Lista de confirmados
+  - **Tipo de manipulação**: Atualizar
 
 
