@@ -1,29 +1,115 @@
-# Operações Candidatas projeto - Diagramas ToBe
-
-* Autenticar ciclista (Unitário)
-* Exibir mensagens (Unitário)
-* Obter informações do passeio (Entidade)
-* Obter informações do ciclista (Entidade)
-* Obter localização do ciclista (Entidade)
-* Criar grupo (Tarefa)
-* Inserir Ciclista no grupo (Entidade)
-* Obter rotas próximas (Entidade)
-* Obter informações de clima (Entidade)
-
-# Operações Candidatas projeto - Diagrama de casos de uso
-* Criar grupo (Entidade)
-* Pesquisar grupo (Tarefa)
-* Solicitar entrada no grupo (Tarefa)
-* Confirma passeio/ presença (Tarefa)
-
-# Operações candidatas FINAIS a serviço do projeto.
-* Exibir mensagens (Unitário)
-* Obter informações do passeio (Entidade)
-* Obter informações do ciclista (Entidade)
-* Obter localização do ciclista (Entidade)
-* Inserir Ciclista no grupo (Entidade)
-* Obter rotas próximas (Entidade)
-* Obter informações de clima (Entidade)
-* Pesquisar grupo (Tarefa)
-* Solicitar entrada no grupo (Tarefa)
-* Confirma passeio/ presença (Tarefa)
+<h2>Operações Candidatas projeto - Diagramas ToBe</h2>
+    <table border="1">
+        <tr>
+            <th>Operação</th>
+            <th>Tipo</th>
+        </tr>
+        <tr>
+            <td>Autenticar ciclista</td>
+            <td>Unitário</td>
+        </tr>
+        <tr>
+            <td>Exibir mensagens</td>
+            <td>Unitário</td>
+        </tr>
+        <tr>
+            <td>Obter informações do passeio</td>
+            <td>Entidade</td>
+        </tr>
+        <tr>
+            <td>Obter informações do ciclista</td>
+            <td>Entidade</td>
+        </tr>
+        <tr>
+            <td>Obter localização do ciclista</td>
+            <td>Entidade</td>
+        </tr>
+        <tr>
+            <td>Criar grupo</td>
+            <td>Tarefa</td>
+        </tr>
+        <tr>
+            <td>Inserir Ciclista no grupo</td>
+            <td>Entidade</td>
+        </tr>
+        <tr>
+            <td>Obter rotas próximas</td>
+            <td>Entidade</td>
+        </tr>
+        <tr>
+            <td>Obter informações de clima</td>
+            <td>Entidade</td>
+        </tr>
+    </table>
+    <br>
+    <h2>Operações Candidatas projeto - Diagrama de casos de uso</h2>
+    <table>
+        <tr>
+            <th>Operação</th>
+            <th>Tipo</th>
+        </tr>
+        <tr>
+            <td>Criar grupo</td>
+            <td>Entidade</td>
+        </tr>
+        <tr>
+            <td>Pesquisar grupo</td>
+            <td>Tarefa</td>
+        </tr>
+        <tr>
+            <td>Solicitar entrada no grupo</td>
+            <td>Tarefa</td>
+        </tr>
+        <tr>
+            <td>Confirma passeio/presença</td>
+            <td>Tarefa</td>
+        </tr>
+    </table>
+    <br>
+    <h2>Operações candidatas FINAIS a serviço do projeto</h2>
+    <table>
+        <tr>
+            <th>Operação</th>
+            <th>Tipo</th>
+        </tr>
+        <tr>
+            <td>Exibir mensagens</td>
+            <td>Unitário</td>
+        </tr>
+        <tr>
+            <td>Obter informações do passeio</td>
+            <td>Entidade</td>
+        </tr>
+        <tr>
+            <td>Obter informações do ciclista</td>
+            <td>Entidade</td>
+        </tr>
+        <tr>
+            <td>Obter localização do ciclista</td>
+            <td>Entidade</td>
+        </tr>
+        <tr>
+            <td>Inserir Ciclista no grupo</td>
+            <td>Entidade</td>
+        </tr>
+        <tr>
+            <td>Obter rotas próximas</td>
+            <td>Entidade</td>
+        </tr>
+        <tr>
+            <td>Obter informações de clima</td>
+            <td>Entidade</td>
+        </tr>
+        <tr>
+            <td>Pesquisar grupo</td>
+            <td>Tarefa</td>
+        </tr>
+        <tr>
+            <td>Solicitar entrada no grupo</td>
+            <td>Tarefa</td>
+        </tr>
+        <tr>
+            <td>Confirma passeio/presença</td>
+            <td>Tarefa</td>
+        </tr>
+    </table>
