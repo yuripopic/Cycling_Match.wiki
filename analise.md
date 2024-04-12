@@ -113,3 +113,57 @@
             <td>Tarefa</td>
         </tr>
     </table>
+    <table>
+        <tr>
+            <th>Operações</th>
+            <th>Classificações</th>
+        </tr>
+        <tr>
+            <td>Autenticar ciclista</td>
+            <td>Desenvolver</td>
+        </tr>
+        <tr>
+            <td>Criar grupo</td>
+            <td>Reutilizar</td>
+        </tr>
+        <tr>
+            <td>Exibir mensagens</td>
+            <td>Reutilizar</td>
+        </tr>
+        <tr>
+            <td>Obter informações de clima</td>
+            <td>Reutilizar</td>
+        </tr>
+        <tr>
+            <td>Pesquisar grupo</td>
+            <td>Reutilizar</td>
+        </tr>
+        <tr>
+            <td>Solicitar entrada no grupo</td>
+            <td>Reutilizar</td>
+        </tr>
+        <tr>
+            <td>Confirma passeio/presença</td>
+            <td>Reutilizar</td>
+        </tr>
+        <tr>
+            <td>Obter informações do passeio</td>
+            <td>Desenvolver</td>
+        </tr>
+        <tr>
+            <td>Obter informações do ciclista</td>
+            <td>Desenvolver</td>
+        </tr>
+        <tr>
+            <td>Obter localização do ciclista</td>
+            <td>Desenvolver</td>
+        </tr>
+        <tr>
+            <td>Inserir Ciclista no grupo</td>
+            <td>Desenvolver</td>
+        </tr>
+        <tr>
+            <td>Obter rotas próximas</td>
+            <td>Desenvolver</td>
+        </tr>
+    </table>
