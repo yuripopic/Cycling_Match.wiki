@@ -113,6 +113,7 @@
             <td>Tarefa</td>
         </tr>
     </table>
+<h2>Análise de gaps identificando quais serviços serão desenvolvidos e quais poderão ser reusados</h2>
     <table>
         <tr>
             <th>Operações</th>
