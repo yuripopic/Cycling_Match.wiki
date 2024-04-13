@@ -6,15 +6,14 @@
 
 3. Qualidade das Interações: Risco de desentendimentos ou conflitos entre os usuários durante os passeios agendados, afetando negativamente a experiência e a reputação do aplicativo.
 
-# Riscos de projeto  
+# Riscos de projeto   
 
-1. 
+1. Legislação e Regulamentações Governamentais: Risco de mudanças na legislação ou regulamentações governamentais que estejam relacionadas ao ciclismo ou aplicativos móveis, o que pode exigir ajustes significativos no projeto para garantir conformidade legal e evitar penalidades ou restrições à operação do aplicativo.
 
-2. Escopo mal definido ou em Constante Mudança: Pode haver desafios decorrentes de um escopo de projeto mal definido ou sujeito a mudanças frequentes, levando a dificuldades na estimativa de prazos e custos, bem como na alocação de recursos adequada, podendo resultar em atrasos ou insatisfação do cliente. 
-
-3. 
 
 # Riscos de tecnologia
+
+1. Integração com Serviços de Previsão do Tempo: Risco de dificuldades na integração do aplicativo com serviços de previsão do tempo, levando a imprecisões ou falta de atualizações em tempo real sobre as condições climáticas, o que pode afetar a capacidade dos usuários de planejar e realizar passeios de forma adequada às condições climáticas.
 
 1. Privacidade e Segurança: Risco de violações de privacidade ou preocupações de segurança relacionadas à localização atual dos ciclistas e na verificação de usuário, exigindo uma implementação cuidadosa de medidas de segurança com a proteção e verificação de dados.
 
