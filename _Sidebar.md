@@ -16,7 +16,6 @@
 * [⏳ Estimativas](https://github.com/yuripopic/Cycling_Match/wiki/estimativas)
 
 ## Análises de Mercado
-* [💵 Financeira](https://github.com/yuripopic/Cycling_Match/wiki/Financeira)
 * [📈 Mercado](https://github.com/yuripopic/Cycling_Match/wiki/Mercado)
 
 
