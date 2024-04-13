@@ -22,7 +22,7 @@
 
 3. Integração de Mapas e GPS: Risco de problemas técnicos na integração com serviços de mapas e GPS, afetando a precisão da localização dos usuários, a rotação de mapas e a funcionalidade de navegação, exigindo diversos testes em diferentes dispositivos e localizações.
 
-# probabilidade e impacto
+# Probabilidade e impacto
 
 | Risco                                       | Probabilidade | Impacto | Prioridade |
 |---------------------------------------------|---------------|---------|------------|
