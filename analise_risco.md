@@ -10,6 +10,8 @@
 
 1. Legislação e Regulamentações Governamentais: Risco de mudanças na legislação ou regulamentações governamentais que estejam relacionadas ao ciclismo ou aplicativos móveis, o que pode exigir ajustes significativos no projeto para garantir conformidade legal e evitar penalidades ou restrições à operação do aplicativo.
 
+2. Disponibilidade de Recursos Financeiros: Risco de insuficiência de recursos financeiros para concluir o projeto conforme planejado, seja devido a estimativas de custos subestimadas, dificuldades na captação de investimentos ou problemas de fluxo de caixa.
+
 
 # Riscos de tecnologia
 
