@@ -1,6 +1,6 @@
 # Riscos de pessoas
 
-1. 
+1. Organização dos Grupos: Risco de o organizador do grupo de ciclistas não possuir habilidades adequadas de organização, liderança ou comunicação, o que pode resultar em dificuldades na coordenação eficaz dos passeios ou falta de clareza nas instruções fornecidas aos participantes, prejudicando a experiência geral dos usuários e a reputação do aplicativo.
 
 2. Engajamento dos Usuários: Existe o risco de baixo engajamento por parte dos usuários após o período inicial de uso do aplicativo, o que pode resultar em uma comunidade pouco ativa e poucos eventos agendados.
 
