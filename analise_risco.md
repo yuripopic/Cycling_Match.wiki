@@ -16,7 +16,7 @@
 
 # Riscos de tecnologia
 
-1. Privacidade e Segurança: Risco de violações de privacidade ou preocupações de segurança relacionadas à verificação de usuário ou à localização atual dos ciclistas, exigindo uma implementação cuidadosa de medidas de segurança com a proteção e verificação de dados.
+1. Privacidade e Segurança: Risco de violações de privacidade ou preocupações de segurança relacionadas à localização atual dos ciclistas e na verificação de usuário, exigindo uma implementação cuidadosa de medidas de segurança com a proteção e verificação de dados.
 
 2. Desempenho do Chat em Tempo Real: Pode haver desafios no desenvolvimento de um sistema de chat em tempo real que suporte uma grande quantidade de usuários simultâneos, sem comprometer o desempenho ou a experiência do usuário, principalmente em áreas com conexões de internet instáveis.
 
