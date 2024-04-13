@@ -17,8 +17,6 @@
 
 1. Integração com Serviços de Previsão do Tempo: Risco de dificuldades na integração do aplicativo com serviços de previsão do tempo, levando a imprecisões ou falta de atualizações em tempo real sobre as condições climáticas, o que pode afetar a capacidade dos usuários de planejar e realizar passeios de forma adequada às condições climáticas.
 
-1. Privacidade e Segurança: Risco de violações de privacidade ou preocupações de segurança relacionadas à localização atual dos ciclistas e na verificação de usuário, exigindo uma implementação cuidadosa de medidas de segurança com a proteção e verificação de dados.
-
 2. Desempenho do Chat em Tempo Real: Pode haver desafios no desenvolvimento de um sistema de chat em tempo real que suporte uma grande quantidade de usuários simultâneos, sem comprometer o desempenho ou a experiência do usuário, principalmente em áreas com conexões de internet instáveis.
 
 3. Integração de Mapas e GPS: Risco de problemas técnicos na integração com serviços de mapas e GPS, afetando a precisão da localização dos usuários, a rotação de mapas e a funcionalidade de navegação, exigindo diversos testes em diferentes dispositivos e localizações.
