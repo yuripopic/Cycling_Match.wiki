@@ -40,7 +40,7 @@
 
 ### Organização dos Grupos:
 * Mitigação: Oferecer treinamento e suporte ao organizador do grupo para desenvolver habilidades de organização e comunicação.
-* Contingência: Ter um plano de contingência para substituir o organizador do grupo em caso de necessidade.
+* Contingência: Permitir a existência de mais de um organizadorno grupo.
 
 ### Engajamento dos Usuários:
 * Mitigação: Implementar estratégias de engajamento, como incentivos para participação em eventos e promoção de interações entre os membros.
