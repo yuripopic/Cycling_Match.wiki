@@ -36,3 +36,41 @@
 | Desempenho do Chat em Tempo Real            | Moderada      | Médio   | Média      |
 | Integração de Mapas e GPS                   | Media         | Alto    | Alta       |
 
+# Ações de mitigação e de contigência
+
+### Organização dos Grupos:
+* Mitigação: Oferecer treinamento e suporte ao organizador do grupo para desenvolver habilidades de organização e comunicação.
+* Contingência: Ter um plano de contingência para substituir o organizador do grupo em caso de necessidade.
+
+### Engajamento dos Usuários:
+* Mitigação: Implementar estratégias de engajamento, como incentivos para participação em eventos e promoção de interações entre os membros.
+* Contingência: Desenvolver campanhas de marketing direcionadas para reengajar os usuários inativos e reforçar o valor do aplicativo.
+
+### Qualidade das Interações:
+* Mitigação: Estabelecer diretrizes claras de conduta para os usuários e promover uma cultura de respeito e colaboração dentro da comunidade.
+* Contingência: Designar moderadores para intervir em casos de conflito e garantir uma experiência positiva para todos os participantes.
+
+### Legislação e Regulamentações Governamentais:
+* Mitigação: Manter-se atualizado sobre as regulamentações relevantes e ajustar o aplicativo conforme necessário para garantir conformidade.
+* Contingência: Ter uma equipe jurídica preparada para lidar com possíveis questões legais e buscar soluções rápidas em caso de não conformidade.
+
+### Disponibilidade de Recursos Financeiros:
+* Mitigação: Elaborar um plano financeiro robusto e diversificado, considerando diferentes fontes de receita e estratégias de redução de custos.
+* Contingência: Desenvolver um plano de contingência financeira para lidar com emergências e imprevistos que possam afetar o orçamento do projeto.
+
+### Alto Volume de Erros nos Testes Aplicados:
+* Mitigação: Implementar práticas de desenvolvimento de software mais rigorosas, como revisões de código e testes automatizados.
+* Contingência: Ter uma equipe de suporte técnico pronta para responder rapidamente e corrigir quaisquer problemas que surgirem após o lançamento.
+
+### Integração com Serviços de Previsão do Tempo:
+* Mitigação: Realizar testes extensivos de integração com os serviços de previsão do tempo em diferentes cenários e condições.
+* Contingência: Implementar um sistema de backup para fornecer informações meteorológicas alternativas em caso de falha na integração.
+
+### Desempenho do Chat em Tempo Real:
+* Mitigação: Utilizar tecnologias de comunicação robustas e escaláveis e realizar testes de carga para garantir que o chat funcione adequadamente mesmo com alto volume de usuários.
+* Contingência: Implementar um sistema de mensagens offline para garantir a comunicação contínua em caso de falha na rede.
+
+### Integração de Mapas e GPS:
+* Mitigação: Trabalhar em estreita colaboração com os provedores de serviços de mapas e GPS para garantir uma integração estável e precisa.
+* Contingência: Oferecer opções de navegação offline para os usuários em caso de problemas de conectividade ou indisponibilidade do serviço de mapas online.
+
