@@ -68,7 +68,7 @@
 
 ### Desempenho do Chat em Tempo Real:
 * Mitigação: Utilizar tecnologias de comunicação robustas e escaláveis e realizar testes de carga para garantir que o chat funcione adequadamente mesmo com alto volume de usuários.
-* Contingência: Implementar um sistema de mensagens offline para garantir a comunicação contínua em caso de falha na rede.
+* Contingência: Implementar um sistema de avisos previos do organizador com as informações necessárias do passeio.
 
 ### Integração de Mapas e GPS:
 * Mitigação: Trabalhar em estreita colaboração com os provedores de serviços de mapas e GPS para garantir uma integração estável e precisa.
