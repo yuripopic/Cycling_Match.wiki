@@ -22,4 +22,17 @@
 
 3. Integração de Mapas e GPS: Risco de problemas técnicos na integração com serviços de mapas e GPS, afetando a precisão da localização dos usuários, a rotação de mapas e a funcionalidade de navegação, exigindo diversos testes em diferentes dispositivos e localizações.
 
+# probabilidade e impacto
+
+| Risco                                       | Probabilidade | Impacto | Prioridade |
+|---------------------------------------------|---------------|---------|------------|
+| Organização dos Grupos                     | Moderada      | Alto    | Alta       |
+| Engajamento dos Usuários                   | Alta          | Médio   | Alta       |
+| Qualidade das Interações                   | Moderada      | Médio   | Média      |
+| Legislação e Regulamentações Governamentais| Baixa         | Alto    | Alta       |
+| Disponibilidade de Recursos Financeiros    | Alta          | Alto    | Alta       |
+| Alto Volume de Erros nos Testes Aplicados  | Moderada      | Alto    | Alta       |
+| Integração com Serviços de Previsão do Tempo | Baixa       | Médio   | Média      |
+| Desempenho do Chat em Tempo Real           | Moderada      | Médio   | Média      |
+| Integração de Mapas e GPS                 | Moderada      | Alto    | Alta       |
 
