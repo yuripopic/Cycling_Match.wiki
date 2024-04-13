@@ -1,10 +1,10 @@
 # Riscos de pessoas
 
-1. Organização dos Grupos: Risco de o organizador do grupo de ciclistas não possuir habilidades adequadas de organização, liderança ou comunicação, o que pode resultar em dificuldades na coordenação eficaz dos passeios ou falta de clareza nas instruções fornecidas aos participantes, prejudicando a experiência geral dos usuários e a reputação do aplicativo.
+1. Gerenciamento de Feedback dos Usuários: Pode haver dificuldade na gestão eficiente do feedback dos usuários
 
 2. Engajamento dos Usuários: Existe o risco de baixo engajamento por parte dos usuários após o período inicial de uso do aplicativo, o que pode resultar em uma comunidade pouco ativa e poucos eventos agendados.
 
-3. Qualidade das Interações: Risco de desentendimentos ou conflitos entre os usuários durante os passeios agendados, afetando negativamente a experiência e a reputação do aplicativo.
+3. Falta de Envolvimento dos Stakeholders: Risco de falta de envolvimento e comprometimento dos stakeholders-chave durante o desenvolvimento do projeto.
 
 # Riscos de projeto   
 
@@ -26,15 +26,15 @@
 
 | Risco                                       | Probabilidade | Impacto | Prioridade |
 |---------------------------------------------|---------------|---------|------------|
-| Organização dos Grupos                      | Moderada      | Alto    | Alta       |
+| Gerenciamento de Feedback dos Usuários      | Médio         | Alto    | Alta       |
 | Engajamento dos Usuários                    | Médio         | Alto    | Alta       |
-| Qualidade das Interações                    | Moderada      | Alto    | Média      |
+| Falta de Envolvimento dos Stakeholders      | Médio         | Alto    | Médio      |
 | Legislação e Regulamentações Governamentais | Baixa         | Alto    | Alta       |
 | Disponibilidade de Recursos Financeiros     | Moderada      | Alto    | Alta       |
 | Alto Volume de Erros nos Testes Aplicados   | Moderada      | Alto    | Alta       |
-| Integração com Serviços de Previsão do Tempo | Baixa        | Médio   | Média      |
-| Desempenho do Chat em Tempo Real            | Moderada      | Médio   | Média      |
-| Integração de Mapas e GPS                   | Media         | Alto    | Alta       |
+| Integração com Serviços de Previsão do Tempo | Baixa        | Médio   | Médio      |
+| Desempenho do Chat em Tempo Real            | Moderada      | Médio   | Médio      |
+| Integração de Mapas e GPS                   | Médio         | Alto    | Alta       |
 
 # Ações de mitigação e de contigência
 
