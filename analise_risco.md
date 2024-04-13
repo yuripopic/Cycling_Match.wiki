@@ -10,7 +10,7 @@
 
 1. 
 
-2. Escopo Mal Definido ou em Constante Mudança: Pode haver desafios decorrentes de um escopo de projeto mal definido ou sujeito a mudanças frequentes, levando a dificuldades na estimativa de prazos e custos, bem como na alocação de recursos adequada, podendo resultar em atrasos ou insatisfação do cliente. 
+2. Escopo mal definido ou em Constante Mudança: Pode haver desafios decorrentes de um escopo de projeto mal definido ou sujeito a mudanças frequentes, levando a dificuldades na estimativa de prazos e custos, bem como na alocação de recursos adequada, podendo resultar em atrasos ou insatisfação do cliente. 
 
 3. 
 
