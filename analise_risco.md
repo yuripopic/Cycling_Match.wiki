@@ -12,6 +12,7 @@
 
 2. Disponibilidade de Recursos Financeiros: Risco de insuficiência de recursos financeiros para concluir o projeto conforme planejado, seja devido a estimativas de custos subestimadas, dificuldades na captação de investimentos ou problemas de fluxo de caixa.
 
+3. Alto Volume de Erros nos Testes Aplicados: Risco de encontrar um número significativo de erros durante os testes funcionais, o que pode indicar problemas graves de qualidade no desenvolvimento do aplicativo. Isso pode resultar em atrasos na entrega, aumento nos custos de correção e comprometimento da confiança dos usuários no produto final.
 
 # Riscos de tecnologia
 
