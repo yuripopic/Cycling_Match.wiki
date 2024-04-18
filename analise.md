@@ -23,18 +23,17 @@
 
 <h2>Operações candidatas FINAIS a serviço do projeto</h2>
 
-| Operação                     | Tipo      |
-|------------------------------|-----------|
-| Exibir mensagens             | Utilitário  |
-| Obter informações do passeio | Entidade  |
-| Obter informações do ciclista| Entidade  |
-| Obter localização do ciclista| Entidade|
-| Inserir Ciclista no grupo    | Entidade  |
-| Obter rotas próximas        | Entidade  |
-| Obter informações de clima   | Entidade  |
-| Pesquisar grupo              | Tarefa    |
-| Solicitar entrada no grupo   | Tarefa    |
-| Confirma passeio/presença    | Tarefa    |
+| Operação                     | 
+|------------------------------|
+| Exibir mensagens             | 
+| Obter informações do passeio | 
+| Obter informações do ciclista| 
+| Inserir Ciclista no grupo    | 
+| Obter rotas próximas         | 
+| Obter informações de clima   | 
+| Pesquisar grupo              | 
+| Solicitar entrada no grupo   | 
+| Confirma passeio/presença    | 
 
 ## Análise de gaps identificando quais serviços serão desenvolvidos e quais poderão ser reusados
 
