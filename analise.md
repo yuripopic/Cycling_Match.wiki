@@ -2,7 +2,7 @@
 
 | Operação                   | Tipo     |
 |----------------------------|----------|
-| Autenticar ciclista        | Tarefa   |
+| Autenticar ciclista        | Utilitário |
 | Exibir mensagens           | Utilitário |
 | Obter informações do passeio | Entidade |
 | Obter informações do ciclista | Entidade |
