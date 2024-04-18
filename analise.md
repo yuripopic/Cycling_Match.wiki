@@ -1,4 +1,5 @@
 <h2>Operações Candidatas projeto - Diagramas ToBe</h2>
+
 | Operação                   | Tipo     |
 |----------------------------|----------|
 | Autenticar ciclista        | Utilitário |
@@ -21,6 +22,7 @@
 | Confirma passeio/presença  | Tarefa   |
 
 <h2>Operações candidatas FINAIS a serviço do projeto</h2>
+
 | Operação                     | Tipo      |
 |------------------------------|-----------|
 | Exibir mensagens             | Utilitário  |
