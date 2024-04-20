@@ -40,4 +40,4 @@
 - Salario equipe: R$245,00 por hora
 - Jornada: 8 horas por dia
 - Prazo de entrega: 40 dias
-- **Custo total: R$78400,00**
+- **Custo total: R$78.400,00**
