@@ -35,4 +35,6 @@
   - **Entidades**: Ciclista, Notificação, Informações do passeio, Lista de confirmados
   - **Tipo de manipulação**: Atualizar
 
+### Estimativa de custo:
 
+- R$78400,00
