@@ -13,6 +13,7 @@
 * [📋 Itens de Configuração (IC's)](https://github.com/yuripopic/Cycling_Match/wiki/ics)
 * [🗺️ Plano de Projeto: Escopo/Backlog](https://github.com/yuripopic/Cycling_Match/wiki/escopo)
 * [🗺️ Plano de Projeto: Identificar e Analisar Riscos](https://github.com/yuripopic/Cycling_Match/wiki/analise_risco)
+* [🗺️ Plano de Projeto: Cronograma Orçamento e Quadro Kanban](https://github.com/yuripopic/Cycling_Match/wiki/cronograma)
 * [⏳ Estimativas](https://github.com/yuripopic/Cycling_Match/wiki/estimativas)
 
 ## Análises de Mercado
