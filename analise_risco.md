@@ -38,17 +38,18 @@
 
 # Ações de mitigação e de contigência
 
-### Organização dos Grupos:
-* Mitigação: Oferecer treinamento e suporte ao organizador do grupo para desenvolver habilidades de organização e comunicação.
-* Contingência: Permitir a existência de mais de um organizadorno grupo.
+### Gerenciamento de Feedback dos Usuários:
+* Mitigação: Estabelecer canais de comunicação claros para os usuários e solicitar seus feedbacks apos os passeios.
+* Contingência: Ter um processo robusto para filtrar e priorizar o feedback dos usuários, identificando problemas urgentes e implementando soluções rapidamente.
 
 ### Engajamento dos Usuários:
 * Mitigação: Implementar estratégias de engajamento, como incentivos para participação em eventos e promoção de interações entre os membros.
 * Contingência: Desenvolver campanhas de marketing direcionadas para reengajar os usuários inativos e reforçar o valor do aplicativo.
 
-### Qualidade das Interações:
-* Mitigação: Estabelecer diretrizes claras de conduta para os usuários e promover uma cultura de respeito e colaboração dentro da comunidade.
-* Contingência: Designar moderadores para intervir em casos de conflito e garantir uma experiência positiva para todos os participantes.
+### Falta de Envolvimento dos Stakeholders:
+* Mitigação: Estabelecer uma comunicação clara e regular com os stakeholders-chave desde o início do projeto, mantendo-os informados sobre o progresso, desafios e oportunidades. 
+* Contingência: Identificar as razões por trás do envolvimento dos stakeholders começar a diminuir e fazer reuniões para discutir preocupações específicas, ajustes na comunicação ou na estratégia do projeto para melhor atender às expectativas.
+
 
 ### Legislação e Regulamentações Governamentais:
 * Mitigação: Manter-se atualizado sobre as regulamentações relevantes e ajustar o aplicativo conforme necessário para garantir conformidade.
