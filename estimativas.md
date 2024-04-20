@@ -37,4 +37,7 @@
 
 ### Estimativa de custo:
 
-- R$78400,00
+- Salario equipe: R$245,00 por hora
+- Jornada: 8 horas por dia
+- Prazo de entrega: 40 dias
+- **Custo total: R$78400,00**
