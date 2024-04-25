@@ -22,6 +22,7 @@
 
 ## Operações Candidatas projeto - Diagrama de casos de uso
 
+```
 ### Criar Grupo
 - **Função:** Permite aos organizadores criar um novo passeio de bicicleta com detalhes como localização, data e hora.
 - **Atores:** Organizador registrado no aplicativo.
@@ -45,6 +46,7 @@
   5.1. Sistema aprova criação
   6. Organizador recebe aprovação
   7. Grupo é criado
+```
 ```
 
 <h2>Operações candidatas FINAIS a serviço do projeto</h2>
