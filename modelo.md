@@ -309,6 +309,7 @@
   6. Organizador aprova a entrada
 ```
 
+
 - **Fluxo alternativo 1 (Verificação de perfil do ciclista é negado):**
 ```
   1. Ciclista solicita entrada em um grupo
