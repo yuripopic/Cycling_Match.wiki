@@ -1,3 +1,4 @@
+# Especificar os Esquemas de Mensagens dos serviços
 1. **Cadastro de Usuário**:
    - Entrada: Nome de usuário, endereço de e-mail, senha.
    - Saída: Confirmação de cadastro bem-sucedido ou mensagem de erro em caso de falha.
