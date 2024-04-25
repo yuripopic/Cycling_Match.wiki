@@ -8,6 +8,7 @@
 ## Definições de Projeto
 * [✏️ Fase de Modelagem](https://github.com/yuripopic/Cycling_Match/wiki/modelo)
 * [🔍 Fase de Análise](https://github.com/yuripopic/Cycling_Match/wiki/analise)
+* [🖌️ Fase de Design](https://github.com/yuripopic/Cycling_Match/wiki/design)
 * [🖼️ Modelo Canva](https://github.com/yuripopic/Cycling_Match/wiki/gestao)
 * [⚙️ Requisitos não Funcionais](https://github.com/yuripopic/Cycling_Match/wiki/docs)
 * [📋 Itens de Configuração (IC's)](https://github.com/yuripopic/Cycling_Match/wiki/ics)
