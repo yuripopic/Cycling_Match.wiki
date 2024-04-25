@@ -25,7 +25,7 @@
 
 ### Criar Grupo
 - **Função:** Permite aos organizadores criar um novo passeio de bicicleta com detalhes como localização, data e hora.
-- **Atores:** Organizador registrado no aplicativo.
+- **Atores:** Organizador
 - **Fluxo Principal (Grupo aprovado):**
 ```
 1. Organizador cria o grupo para ciclistas
@@ -51,7 +51,7 @@ ________________________________________________________________________________
 
 ### Pesquisar Grupo
 - **Função:** Permite aos ciclistas encontrar grupos de passeio de bicicleta.
-- **Atores:** Ciclista registrado no aplicativo.
+- **Atores:** Ciclista
 - **Fluxo Principal (Grupo escolhido):**
 ```
   1. Ciclista pesquisa por grupos disponíveis
@@ -63,7 +63,7 @@ ________________________________________________________________________________
 
 ### Solicitar entrada no grupo
 - **Função:** Permite aos ciclistas solicitar entrada em passeios de bicicleta.
-- **Atores:** Ciclista, Organizador do Grupo de Passeio.
+- **Atores:** Ciclista e Organizador 
 - **Fluxo Principal (Ciclista é aprovado no grupo):**
 ```
   1. Ciclista solicita entrada em um grupo
@@ -97,7 +97,7 @@ ________________________________________________________________________________
 
 ### Confirmar passeio/presença
 - **Função:** Permite ao Organizador confirmar um passeio e aos ciclistas confirmarem presença.
-- **Atores:** Organizador, Ciclista.
+- **Atores:** Ciclista e Organizador
 - **Fluxo Principal (Presença confirmada):**
 ```
   1. Organizador confirma passeio
