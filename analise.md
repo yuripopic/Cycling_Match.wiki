@@ -59,6 +59,13 @@ ________________________________________________________________________________
   3. Ciclista verifica informações dos grupos
   4. Escolhe grupo
 ```
+
+- **Fluxo Alternativo(Grupo não encontrado):**
+```
+  1. Ciclista pesquisa por grupos disponíveis
+  2. Sistema retorna que não há grupos próximos do ciclista
+  3. Ciclista pesquisa grupos em outra localização
+```
 ________________________________________________________________________________________________________
 
 ### Solicitar entrada no grupo
