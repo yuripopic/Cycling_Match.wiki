@@ -49,6 +49,75 @@
 ```
 ________________________________________________________________________________________________________
 
+### Pesquisar Grupo
+- **Função:** Permite aos ciclistas encontrar grupos de passeio de bicicleta.
+- **Atores:** Ciclista registrado no aplicativo.
+- **Fluxo Principal (Grupo escolhido):**
+```
+  1. Ciclista pesquisa por grupos disponíveis
+  2 Sistema retorna grupos mais próximos do ciclista
+  3. Ciclista verifica informações dos grupos
+  4. Escolhe grupo
+```
+________________________________________________________________________________________________________
+
+### Solicitar entrada no grupo
+- **Função:** Permite aos ciclistas solicitar entrada em passeios de bicicleta.
+- **Atores:** Ciclista, Organizador do Grupo de Passeio.
+- **Fluxo Principal (Ciclista é aprovado no grupo):**
+```
+  1. Ciclista solicita entrada em um grupo
+  2. Sistema solicita verificação de perfil ao Ciclista
+  3. Ciclista realiza verificação
+  4. sistema aprova verificação
+  5. Organizador recebe solicitação 
+  6. Organizador aprova a entrada
+```
+
+- **Fluxo alternativo 1 (Verificação de perfil do ciclista é negado):**
+```
+  1. Ciclista solicita entrada em um grupo
+  2. Sistema solicita verificação de perfil ao Ciclista
+  3. Ciclista realiza verificação
+  4. sistema não aprova verificação
+```
+
+- **Fluxo alternativo 2 (Organizador nega entrada do Ciclista no grupo):**
+```
+  1. Ciclista solicita entrada em um grupo
+  2. Sistema solicita verificação de perfil ao Ciclista
+  3. Ciclista realiza verificação
+  4. sistema aprova verificação
+  5. Organizador recebe solicitação 
+  6. Organizador não aprova a entrada
+  7. Ciclista solicita entrada de novo no mesmo ou em outro grupo
+```
+
+________________________________________________________________________________________________________
+
+### Confirmar passeio/presença
+- **Função:** Permite ao Organizador confirmar um passeio e aos ciclistas confirmarem presença.
+- **Atores:** Organizador, Ciclista.
+- **Fluxo Principal (Presença confirmada):**
+```
+  1. Organizador confirma passeio
+  2. Sistema notifica ciclista
+  3. Ciclista verifica informações novamente antes de confirmar presença
+  4. Ciclista confirma a presença
+  5. Sistema notifica organizador 
+  6. Sistema inclui o Ciclista na lista de confirmados
+```
+
+- **Fluxo alternativo (Presença não confirmada):**
+```
+  1. Organizador confirma passeio
+  2. Sistema notifica ciclista
+  3. Ciclista verifica informações novamente antes de confirmar presença
+  4. Ciclista não confirma a presença
+  5. Sistema notifica organizador 
+  6. Sistema retira ciclista da lista
+```
+
 <h2>Operações candidatas FINAIS a serviço do projeto</h2>
 
 | Operação                   | Tipo      |
