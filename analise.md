@@ -47,7 +47,7 @@
   6. Organizador recebe aprovação
   7. Grupo é criado
 ```
-
+________________________________________________________________________________________________________
 
 <h2>Operações candidatas FINAIS a serviço do projeto</h2>
 
