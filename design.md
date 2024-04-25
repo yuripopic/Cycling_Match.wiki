@@ -33,3 +33,4 @@
 | Retira o Ciclista da Lista de Participantes  | ID do grupo, ID do ciclista       | Confirmação de remoção do ciclista da lista de participantes do grupo ou mensagem de erro em caso de falha |
 
 
+# Especificar as Interfaces dos Serviços
