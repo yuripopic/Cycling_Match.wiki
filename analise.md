@@ -131,7 +131,7 @@ ________________________________________________________________________________
 * Obter informações do ciclista
 * Pesquisar grupos próximos
 * Escolher grupo
-* Solicta entrada no grupo
+* Solicita entrada no grupo
 * Realiza a verificação do perfil
 * Verifica informações do passeio
 
@@ -142,15 +142,20 @@ ________________________________________________________________________________
 * Confirma o passeio
 
 ### <<Serviço Verificação>>
-* Verificar informações do grupo criado
-* Solicita a verificação do perfil ao ciclista
-* Envia notificações ao ciclista
-* Envia notificações ao organizador
+* Verifica informações do grupo criado
+* Verifica perfil do ciclista
 
 ### <<Serviço Grupo>>
 * Retorna grupos próximos ao ciclista
 * Insere o ciclista na lista de participantes
 * Retira o ciclista da lista de participantes
+
+### <<Serviço Mensagem>>
+* Envia notificação ao ciclista
+* Envia notificação ao organizador 
+* Envia mensagem
+
+
 
 ## Análise de gaps identificando quais serviços serão desenvolvidos e quais poderão ser reusados
 
