@@ -120,17 +120,13 @@ ________________________________________________________________________________
 
 <h2>Operações candidatas FINAIS a serviço do projeto</h2>
 
-| Operação                   | Tipo      |
-|----------------------------|-----------|
-| Exibir mensagens           | Utilitário|
-| Obter informações do passeio | Entidade |
-| Obter informações do ciclista | Entidade|
-| Inserir Ciclista no grupo  | Tarefa    |
-| Obter rotas próximas       | Entidade  |
-| Obter informações de clima | Entidade  |
-| Pesquisar grupo            | Tarefa    |
-| Solicitar entrada no grupo | Tarefa    |
-| Confirma passeio/presença  | Tarefa    |
+### <<Serviço Ciclista>>
+* Obter informações do ciclista
+* Pesquisar grupos próximos
+* Escolher grupo
+* Solicta entrada no grupo
+* Realiza a verificação de perfil
+* Verifica informações do passeio
 
 ## Análise de gaps identificando quais serviços serão desenvolvidos e quais poderão ser reusados
 
