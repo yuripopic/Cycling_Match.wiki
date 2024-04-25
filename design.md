@@ -16,3 +16,20 @@
 | Preencher Informações do Passeio | ID do grupo, informações da rota (rota, distância, altitude, pontos de interesse, etc.) | Confirmação de informações do passeio preenchidas com sucesso ou mensagem de erro em caso de falha |
 | Aprovar Entrada dos Ciclistas | ID do grupo, ID da solicitação de entrada, ação (aprovar ou recusar) | Confirmação de entrada de ciclistas aprovada ou recusada com sucesso ou mensagem de erro em caso de falha |
 | Confirmar o Passeio           | ID do grupo                       | Confirmação de que o passeio foi confirmado ou mensagem de erro em caso de falha |
+
+## Serviço Verificação
+| Operação                           | Entrada                            | Saída                                                                |
+|------------------------------------|------------------------------------|----------------------------------------------------------------------|
+| Verificar Informações do Grupo Criado | ID do grupo                    | Dados do grupo (nome, descrição, localização, data e hora do passeio, etc.) ou mensagem de erro em caso de falha |
+| Solicitar Verificação do Perfil ao Ciclista | ID do ciclista             | Confirmação de solicitação de verificação enviada com sucesso ou mensagem de erro em caso de falha |
+| Enviar Notificações ao Ciclista   | ID do ciclista, mensagem          | Confirmação de notificação enviada com sucesso ou mensagem de erro em caso de falha |
+| Enviar Notificações ao Organizador | ID do organizador, mensagem      | Confirmação de notificação enviada com sucesso ou mensagem de erro em caso de falha |
+
+## Serviço Grupo
+| Operação                                     | Entrada                            | Saída                                                                |
+|----------------------------------------------|------------------------------------|----------------------------------------------------------------------|
+| Retorna Grupos Próximos ao Ciclista          | Localização atual do ciclista     | Lista de grupos de ciclismo disponíveis próximos (nome do grupo, localização do ponto de partida, horário do passeio, nível de dificuldade, etc.) ou mensagem indicando que nenhum grupo foi encontrado |
+| Insere o Ciclista na Lista de Participantes  | ID do grupo, ID do ciclista       | Confirmação de inserção do ciclista na lista de participantes do grupo ou mensagem de erro em caso de falha |
+| Retira o Ciclista da Lista de Participantes  | ID do grupo, ID do ciclista       | Confirmação de remoção do ciclista da lista de participantes do grupo ou mensagem de erro em caso de falha |
+
+
