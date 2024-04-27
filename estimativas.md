@@ -52,3 +52,13 @@
 - Prazo de entrega: 25 dias
 
  **Custo total: (3 pessoas X R$70,00) X 8 horas X 25 dias  = R$42.000,00**
+
+## Distribuir esforço de acordo com a complexidade:
+
+|CASOS DE USO             | PUC  | %PARTICIPAÇÃO |
+|-------------------------|------|---------------|
+|UC1: Criar grupo         | 9,58 | 32.55%        |
+|UC2: Pesquisar grupo     | 5,75 | 19.57%        |
+|UC3: Solicitar entrada   | 6,39 | 21.73%        |
+|UC4: Confirmar presença  | 7,67 | 26.15%        |
+| total PUC               | 29,39| 100%          |
