@@ -129,7 +129,7 @@ ________________________________________________________________________________
 
 <h2>Operações candidatas FINAIS a serviço do projeto</h2>
 
-| <<Serviço Ciclista>>     | Serviço Organizador    | Serviço Lista          | Serviço Organizar Grupo       |
+| Serviço Ciclista>        | Serviço Organizador    | Serviço Lista          | Serviço Organizar Grupo       |
 |--------------------------|------------------------|------------------------|-------------------------------|
 | Cadastrar ciclista       | Cadastrar organizador  | Listar organizadores   | Criar grupo                   |
 | Autenticar ciclista      | Listar organizador     | Listar ciclistas       | Definir rotas                 |
