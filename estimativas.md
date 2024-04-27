@@ -35,9 +35,21 @@
   - **Entidades**: Ciclista, Notificação, Informações do passeio, Lista de confirmados
   - **Tipo de manipulação**: Atualizar
 
+
+
+* Pontos por UC: 29,39
+* A produtividade média da minha equipe: 10 horas por PUC
+* Equipe de 3 pessoas: Yuri, Filipe, Lucas
+* Jornada de 8 horas diárias
+
+### Estimar esforço e prazo:
+
+* Esforço -> 29,39 pontos X 20 horas = 587,8 horas
+* Prazo -> 587,8 horas / (3 pessoas X 8 horas) = 24,49 (25 dias)
+
 ### Estimativa de custo:
 
 - Salario equipe: R$245,00 por hora
 - Jornada: 8 horas por dia
-- Prazo de entrega: 40 dias
-- **Custo total: R$78.400,00**
+- Prazo de entrega: 25 dias
+- **Custo total: R$49.000,00**
