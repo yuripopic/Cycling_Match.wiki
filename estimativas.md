@@ -39,7 +39,7 @@
 
 -> Pontos por UC: 29,39
 
--> A produtividade média da minha equipe: 10 horas por PUC
+-> A produtividade média da minha equipe: 20 horas por PUC
 
 -> Equipe de 3 pessoas: Yuri, Filipe, Lucas
 
