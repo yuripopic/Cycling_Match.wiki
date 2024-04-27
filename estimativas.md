@@ -42,10 +42,13 @@
 - Equipe de 3 pessoas: Yuri, Filipe, Lucas
 - Jornada de 8 horas diárias
 - Valor por hora de trabalho: R$70,00 por hora por pessoa
+
 **Esforço: 29,39 pontos X 20 horas = 587,8 horas**
+
 **Prazo: 587,8 horas / (3 pessoas X 8 horas) = 24,49 (25 dias)**
 
 - Salario equipe: R$210,00 por hora
 - Jornada: 8 horas por dia
 - Prazo de entrega: 25 dias
+
  **Custo total: R$42.000,00**
