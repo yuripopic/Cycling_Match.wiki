@@ -32,5 +32,12 @@
 | Insere o Ciclista na Lista de Participantes  | ID do grupo, ID do ciclista       | Confirmação de inserção do ciclista na lista de participantes do grupo ou mensagem de erro em caso de falha |
 | Retira o Ciclista da Lista de Participantes  | ID do grupo, ID do ciclista       | Confirmação de remoção do ciclista da lista de participantes do grupo ou mensagem de erro em caso de falha |
 
+## Serviço Mensagem
+| Operação                           | Entrada                                                                       | Saída                                                                             |
+|-----------------------------------|-------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|
+| Envio de Notificação ao Ciclista  | Identificador único do ciclista, Mensagem                                    | Confirmação de entrega da notificação ou mensagem de erro em caso de falha        |
+| Envio de Notificação ao Organizador | Identificador único do organizador do grupo, Mensagem                        | Confirmação de entrega da notificação ou mensagem de erro em caso de falha        |
+| Envio de Mensagem                  | Identificador único do remetente, Identificador único do destinatário, Mensagem | Confirmação de entrega da mensagem ou mensagem de erro em caso de falha           |
+
 
 # Especificar as Interfaces dos Serviços
