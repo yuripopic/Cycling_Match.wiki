@@ -62,3 +62,13 @@
 |UC3: Solicitar entrada   | 6,39 | 21.73%         |
 |UC4: Confirmar presença  | 7,67 | 26.15%         |
 | total PUC               | 29,39| 100%           |
+
+## Distribuir esforço de acordo com a complexidade:
+
+|CASOS DE USO             | % PARTICIPAÇÃO | Dias |
+|-------------------------|----------------|------|
+|UC1: Criar grupo         | 32.55%         |  9   |
+|UC2: Pesquisar grupo     | 19.57%         |  4   |
+|UC3: Solicitar entrada   | 21.73%         |  6   |
+|UC4: Confirmar presença  | 26.15%         |  6   |
+| total PUC               | 100%           | 25   |
