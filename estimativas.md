@@ -9,7 +9,7 @@
 | Total                | 14                | 12                | 9         | 11                  | 46         | 46  | 23  | 29,39|
 
 
-### Legendas dos Itens:
+## Legendas dos Itens:
 
 - **UC1: Criar grupo**
   - **Tipo de interação**: Outro sistema acessado interagindo através da rede. (TCP/IP) e um usuário interagindo através de interface gráfica.
@@ -35,7 +35,7 @@
   - **Entidades**: Ciclista, Notificação, Informações do passeio, Lista de confirmados
   - **Tipo de manipulação**: Atualizar
 
-### Estimar esforço, prazo e custo:
+## Estimar esforço, prazo e custo:
 
 - Pontos por UC: 29,39
 - A produtividade média da minha equipe: 20 horas por PUC
