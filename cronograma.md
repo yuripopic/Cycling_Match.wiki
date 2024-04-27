@@ -57,4 +57,4 @@ Revisão e finalização da documentação do projeto.
 Preparação para o lançamento oficial.
 Duração: 2 semana
 
-CUSTO TOTAL DO PROJETO: R$ 78.400,00.
+CUSTO TOTAL DO PROJETO: R$ 42.000,00.
