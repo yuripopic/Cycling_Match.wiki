@@ -2,20 +2,22 @@
 
 | Operação                         | Tipo       |
 |----------------------------------|------------|
-| Realizar Verificação de perfil   | Utilitário |
-| Preencher informações do passeio | Entidade   |
-| Obter informações do ciclista    | Entidade   |
-| Criar grupo                      | Entidade   |
+| Cadastrar ciclista               | Entidade   |
+|  Cadastrar organizador           | Entidade   |
+| Incluir na lista                 | Entidade   |
+| Escolher grupo                   | Tarefa     |
+| Preencher informações do passeio | Tarefa     |
+| Organizar grupo                  | Tarefa|
 | Pesquisar grupo                  | Tarefa     |
 | Solicitar entrada no grupo       | Tarefa     |
 | Aprovar entrada no grupo         | Tarefa     |
+| Confirmar presença               | Tarefa     |
 | Obter rotas próximas             | Utilitário |
 | Notificar ciclista               | Utilitário |
 | Notificar organizador            | Utilitário |
-| Confirmar presença               | Tarefa     |
-| Incluir na lista                 | Entidade   |
+| Obter informações do ciclista    | Utilitário |
 | Retornar grupos próximos         | Utilitário |
-| Escolher grupo                   | Tarefa     |
+| Realizar Verificação de perfil   | Utilitário |
 | Enviar mensagem                  | Utilitário |
 
 
@@ -127,33 +129,16 @@ ________________________________________________________________________________
 
 <h2>Operações candidatas FINAIS a serviço do projeto</h2>
 
-### <<Serviço Ciclista>>
-* Obter informações do ciclista
-* Pesquisar grupos próximos
-* Escolher grupo
-* Solicita entrada no grupo
-* Realiza a verificação do perfil
-* Verifica informações do passeio
+| <<Serviço Ciclista>>     | Serviço Organizador    | Serviço Lista          | Serviço Organizar Grupo       |
+|--------------------------|------------------------|------------------------|-------------------------------|
+| Cadastrar ciclista       | Cadastrar organizador  | Listar organizadores   | Criar grupo                   |
+| Autenticar ciclista      | Listar organizador     | Listar ciclistas       | Definir rotas                 |
+| Aprovar entrada ciclista | Notificar organizador  | Listar confirmados     | Preencher requisitos do grupo |
+| Notificar ciclista       |                        |                        |                               |
+| Listar ciclistas         |                        |                        |                               |
 
-### <<Serviço Organizador>>
-* Criar grupo
-* Preencher informações do passeio
-* Aprovar entrada dos ciclistas
-* Confirma o passeio
 
-### <<Serviço Verificação>>
-* Verifica informações do grupo criado
-* Verifica perfil do ciclista
 
-### <<Serviço Grupo>>
-* Retorna grupos próximos ao ciclista
-* Insere o ciclista na lista de participantes
-* Retira o ciclista da lista de participantes
-
-### <<Serviço Mensagem>>
-* Envia notificação ao ciclista
-* Envia notificação ao organizador 
-* Envia mensagem
 
 
 
