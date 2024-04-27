@@ -35,14 +35,12 @@
   - **Entidades**: Ciclista, Notificação, Informações do passeio, Lista de confirmados
   - **Tipo de manipulação**: Atualizar
 
-
-
-* Pontos por UC: 29,39
-* A produtividade média da minha equipe: 10 horas por PUC
-* Equipe de 3 pessoas: Yuri, Filipe, Lucas
-* Jornada de 8 horas diárias
-
 ### Estimar esforço e prazo:
+
+- Pontos por UC: 29,39
+- A produtividade média da minha equipe: 10 horas por PUC
+- Equipe de 3 pessoas: Yuri, Filipe, Lucas
+- Jornada de 8 horas diárias
 
 * Esforço -> 29,39 pontos X 20 horas = 587,8 horas
 * Prazo -> 587,8 horas / (3 pessoas X 8 horas) = 24,49 (25 dias)
