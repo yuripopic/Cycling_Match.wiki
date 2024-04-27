@@ -47,8 +47,8 @@
 
 **Prazo: 587,8 horas / (3 pessoas X 8 horas) = 24,49 (25 dias)**
 
-- Salario equipe: R$210,00 por hora
+- Salario equipe: R$70,00 por hora por pessoa
 - Jornada: 8 horas por dia
 - Prazo de entrega: 25 dias
 
- **Custo total: R$42.000,00**
+ **Custo total: (3 pessoas X R$70,00) X 8 horas X 25 dias  = R$42.000,00**
