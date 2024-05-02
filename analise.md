@@ -4,10 +4,10 @@
 |----------------------------------|------------|
 | Cadastrar ciclista               | Entidade   |
 |  Cadastrar organizador           | Entidade   |
-| Incluir na lista                 | Entidade   |
+| Incluir na lista                 | Tarefa     |
 | Escolher grupo                   | Tarefa     |
 | Preencher informações do passeio | Tarefa     |
-| Organizar grupo                  | Tarefa|
+| Organizar grupo                  | Tarefa     |
 | Pesquisar grupo                  | Tarefa     |
 | Solicitar entrada no grupo       | Tarefa     |
 | Aprovar entrada no grupo         | Tarefa     |
