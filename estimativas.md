@@ -12,9 +12,9 @@
 ## Legendas dos Itens:
 
 - **UC1: Criar grupo**
-  - **Tipo de interação**: Outro sistema acessado interagindo através da rede. (TCP/IP) e um usuário interagindo através de interface gráfica.
+  - **Tipo de interação**: usuário interagindo através de interface gráfica.
   - **Regras de negócio**: Mais de três.
-  - **Entidades**: Grupo, Ciclista, Informações do passeio
+  - **Entidades**: Grupo, Organizador, Informações do passeio
   - **Tipo de manipulação**: Criar, Atualizar
 
 - **UC2: Pesquisar grupo**
