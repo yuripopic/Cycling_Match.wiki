@@ -134,8 +134,7 @@ ________________________________________________________________________________
 | Cadastrar ciclista       | Cadastrar organizador  | Listar confirmados     | Criar grupo                   | Notificar organizador  |
 | Autenticar ciclista      |                        | Listar ciclistas       | Definir rotas                 | Notificar ciclista     |
 | Aprovar entrada ciclista |                        | Listar organizadores   | Preencher requisitos do grupo |                        |
-|                          |                        |                        |                               |                        |
-|                          |                        |                        |                               |                        |
+
 
 
 
