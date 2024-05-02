@@ -21,46 +21,6 @@
 ![Captura de tela 2024-05-02 205343](https://github.com/yuripopic/Cycling_Match/assets/88105038/0f1825be-a468-40ac-99c1-757a0161794e)
 
 
-# Especificar as Interfaces dos Serviços
-## Interfaces do Serviço Ciclista
-| Operação                         | Parâmetros de Entrada                                  | Saída                                      |
-|----------------------------------|---------------------------------------------------------|--------------------------------------------|
-| Obter Informações do Ciclista   | IDCiclista (Tipo: string)                              | InformacoesCiclista (Tipo: mensagem definida em algum esquema) |
-| Pesquisar Grupos Próximos       | LocalizacaoAtual (Tipo: mensagem definida em algum esquema) | GruposProximos (Tipo: mensagem definida em algum esquema) |
-| Escolher Grupo                  | IDGrupo (Tipo: string)                                 | ConfirmacaoEscolhaGrupo (Tipo: mensagem definida em algum esquema) |
-| Solicitar Entrada no Grupo      | IDGrupo (Tipo: string), IDCiclista (Tipo: string)      | ConfirmacaoSolicitacaoEntrada (Tipo: mensagem definida em algum esquema) |
-| Realizar Verificação do Perfil  | IDCiclista (Tipo: string)                              | ResultadoVerificacaoPerfil (Tipo: mensagem definida em algum esquema) |
-| Verificar Informações do Passeio| IDGrupo (Tipo: string)                                 | InformacoesPasseio (Tipo: mensagem definida em algum esquema) |
-
-## Interfaces do Serviço Organizador
-| Operação                            | Parâmetros de Entrada                                             | Saída                                           |
-|-------------------------------------|--------------------------------------------------------------------|-------------------------------------------------|
-| Criar Grupo                        | NomeGrupo (Tipo: string), LocalizacaoPartida (Tipo: mensagem definida em algum esquema), HorarioPasseio (Tipo: string), NivelDificuldade (Tipo: string) | ConfirmacaoCriacaoGrupo (Tipo: mensagem definida em algum esquema) |
-| Preencher Informações do Passeio   | IDGrupo (Tipo: string), InformacoesPasseio (Tipo: mensagem definida em algum esquema) | ConfirmacaoPreenchimentoInfoPasseio (Tipo: mensagem definida em algum esquema) |
-| Aprovar Entrada dos Ciclistas       | IDGrupo (Tipo: string), IDCiclista (Tipo: string)                   | ConfirmacaoAprovacaoEntrada (Tipo: mensagem definida em algum esquema) |
-| Confirmar o Passeio                | IDGrupo (Tipo: string)                                            | ConfirmacaoConfirmacaoPasseio (Tipo: mensagem definida em algum esquema) |
-
-## Interfaces do Serviço Verificação
-| Operação                            | Parâmetros de Entrada                                   | Saída                                                 |
-|-------------------------------------|----------------------------------------------------------|-------------------------------------------------------|
-| Verificar Informações do Grupo     | IDGrupo (Tipo: string)                                  | InformacoesGrupo (Tipo: mensagem definida em algum esquema) |
-| Verificar Perfil do Ciclista       | IDCiclista (Tipo: string)                               | PerfilCiclista (Tipo: mensagem definida em algum esquema) |
-
-## Interfaces do Serviço Grupo
-| Operação                                   | Parâmetros de Entrada                                  | Saída                                                 |
-|--------------------------------------------|---------------------------------------------------------|-------------------------------------------------------|
-| Retorna Grupos Próximos ao Ciclista        | LocalizacaoAtual (Tipo: mensagem definida em algum esquema) | GruposProximos (Tipo: mensagem definida em algum esquema) |
-| Insere o Ciclista na Lista de Participantes | IDGrupo (Tipo: string), IDCiclista (Tipo: string)        | ConfirmacaoInsercaoParticipante (Tipo: mensagem definida em algum esquema) |
-| Retira o Ciclista da Lista de Participantes | IDGrupo (Tipo: string), IDCiclista (Tipo: string)        | ConfirmacaoRemocaoParticipante (Tipo: mensagem definida em algum esquema) |
-
-## Interfaces do Serviço Mensagem
-| Operação                              | Parâmetros de Entrada                                  | Saída                                                 |
-|---------------------------------------|---------------------------------------------------------|-------------------------------------------------------|
-| Envia Notificação ao Ciclista         | IDCiclista (Tipo: string), Mensagem (Tipo: string)      | ConfirmacaoEnvioNotificacaoCiclista (Tipo: mensagem definida em algum esquema) ou mensagem de erro em caso de falha |
-| Envia Notificação ao Organizador      | IDOrganizador (Tipo: string), Mensagem (Tipo: string)   | ConfirmacaoEnvioNotificacaoOrganizador (Tipo: mensagem definida em algum esquema) ou mensagem de erro em caso de falha |
-| Envia Mensagem                        | IDRemetente (Tipo: string), IDDestinatario (Tipo: string), Mensagem (Tipo: string) | ConfirmacaoEnvioMensagem (Tipo: mensagem definida em algum esquema) ou mensagem de erro em caso de falha |
-
-
 # Especificar as Políticas e SLA's das Operações dos Serviços
 ## Políticas e SLAs do Serviço Ciclista
 | Políticas de Serviço:                                | SLAs (Service Level Agreements):                            |
