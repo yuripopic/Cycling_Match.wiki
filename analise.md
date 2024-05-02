@@ -146,14 +146,14 @@ ________________________________________________________________________________
 | Operações                    | Classificações |
 |------------------------------|----------------|
 | Autenticar ciclista          | Desenvolver    |
-| Criar grupo                  | Reutilizar     |
-| Exibir mensagens             | Reutilizar     |
-| Obter informações de clima   | Reutilizar     |
-| Pesquisar grupo              | Reutilizar     |
-| Solicitar entrada no grupo   | Reutilizar     |
-| Confirma passeio/presença    | Reutilizar     |
+| Criar grupo                  | Desenvolver    |
+| Exibir mensagens             | Desenvolver    |
+| Inserir Ciclista no grupo    | Desenvolver    |
+| Pesquisar grupo              | Desenvolver    |
+| Solicitar entrada no grupo   | Desenvolver    |
+| Confirma passeio/presença    | Desenvolver    |
 | Obter informações do passeio | Desenvolver    |
 | Obter informações do ciclista| Desenvolver    |
-| Obter localização do ciclista| Reutilizar    |
-| Inserir Ciclista no grupo    | Desenvolver    |
+| Obter localização do ciclista| Reutilizar     |
+| Obter informações de clima   | Reutilizar     |
 | Obter rotas próximas         | Reutilizar     |
