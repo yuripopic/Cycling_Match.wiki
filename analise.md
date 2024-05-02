@@ -129,17 +129,22 @@ ________________________________________________________________________________
 
 <h2>Operações candidatas FINAIS a serviço do projeto</h2>
 
-| Serviço Ciclista         | Serviço Organizador    | Serviço Lista          | Serviço Organizar Grupo       | Serviço Aprovação       |
-|--------------------------|------------------------|------------------------|-------------------------------|-------------------------|
-| Cadastrar ciclista       | Cadastrar organizador  | Listar confirmados     | Criar grupo                   | Autenticar ciclista     |
-|                          |                        | Listar ciclistas       | Definir rotas                 | Aprovar entrada ciclista|
-|                          |                        | Listar organizadores   | Preencher requisitos do grupo |                         |
 
 
 
+![Captura de tela 2024-05-02 202256](https://github.com/yuripopic/Cycling_Match/assets/88105038/e5c1c3aa-29c9-41eb-852f-f46800f23453)
 
 
 
+![Captura de tela 2024-05-02 202333](https://github.com/yuripopic/Cycling_Match/assets/88105038/60df9bf7-8627-48a6-8f54-898045a3e603)
+
+![Captura de tela 2024-05-02 202410](https://github.com/yuripopic/Cycling_Match/assets/88105038/2e998ce2-32ce-4eae-a038-78836e68c2ae)
+
+
+![Captura de tela 2024-05-02 202428](https://github.com/yuripopic/Cycling_Match/assets/88105038/aa7f0a32-9c2b-4ed4-b190-1f0751a2301f)
+
+
+![Captura de tela 2024-05-02 202444](https://github.com/yuripopic/Cycling_Match/assets/88105038/43b72502-47a6-4b8a-b0e9-253b6dcadd8c)
 
 ## Análise de gaps identificando quais serviços serão desenvolvidos e quais poderão ser reusados
 
