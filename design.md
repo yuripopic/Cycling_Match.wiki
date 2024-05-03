@@ -56,7 +56,7 @@
 * SLA Suporte: Prioridade alta (2 horas)
 
 ### Definir rotas:
-* Disponibilidade: 99,9%
+* Disponibilidade: 99%
 * Escala: 24/7
 * Tempo de resposta máximo: 1000 ms
 * SLA Suporte: Prioridade normal (4 horas)
