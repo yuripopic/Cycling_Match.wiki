@@ -163,5 +163,5 @@ ________________________________________________________________________________
 | Obter informações de clima   | Reutilizar     |
 | Obter rotas próximas         | Reutilizar     |
 
-![image](https://github.com/yuripopic/Cycling_Match/assets/88105038/fdc36ce4-a59a-4e13-b1bd-7bc999cffb96)
+
 
