@@ -3,7 +3,7 @@
 ![Captura de tela 2024-05-02 205012](https://github.com/yuripopic/Cycling_Match/assets/88105038/14ad3a62-5c5c-4b2a-a701-286afa9395a8)
 
 ### Políticas e SLA's Serviço Ciclista
-###Cadastrar Ciclista:
+### Cadastrar Ciclista:
 * Disponibilidade: 99,9%
 * Escala: 24/7
 * Tempo de resposta máximo: 500 ms
@@ -14,7 +14,7 @@
 ![Captura de tela 2024-05-02 205111](https://github.com/yuripopic/Cycling_Match/assets/88105038/b274822b-34d5-423b-8a72-95b7278174ae)
 
 ## Políticas e SLA's Serviço Organizador
-###Cadastrar Organizador:
+### Cadastrar Organizador:
 * Disponibilidade: 99,9%
 * Escala: 24/7
 * Tempo de resposta máximo: 500 ms
