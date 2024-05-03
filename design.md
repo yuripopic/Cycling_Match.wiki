@@ -7,7 +7,7 @@
 * Disponibilidade: 99,9%
 * Escala: 24/7
 * Tempo de resposta máximo: 500 ms
-* Suporte: Prioridade alta (2 horas) 
+* SLA Suporte: Prioridade alta (2 horas) 
 
 ## Serviço Organizador
 
@@ -18,9 +18,27 @@
 * Disponibilidade: 99,9%
 * Escala: 24/7
 * Tempo de resposta máximo: 500 ms
-* Suporte: Prioridade alta (2 horas) 
+* SLA Suporte: Prioridade alta (2 horas) 
 
 ## Serviço Lista
+
+### Listar Ciclistas:
+* Disponibilidade: 99,9%
+* Escala: 24/7
+* Tempo de resposta máximo: 300 ms
+* SLA Suporte: Prioridade normal (4 horas) 
+
+### Listar Organizadores:
+* Disponibilidade: 99,9%
+* Escala: 24/7
+* Tempo de resposta máximo: 300 ms
+* SLA Suporte: Prioridade normal (4 horas) 
+
+### Listar Confirmados:
+* Disponibilidade: 99,9%
+* Escala: 24/7
+* Tempo de resposta máximo: 300 ms
+* SLA Suporte: Prioridade alta (2 horas) 
 
 
 ![Captura de tela 2024-05-02 205157](https://github.com/yuripopic/Cycling_Match/assets/88105038/a14d8a87-f656-4fff-a854-65bd55eb2e9f)
