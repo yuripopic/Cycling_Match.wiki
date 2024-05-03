@@ -49,10 +49,39 @@
 
 ### Políticas e SLA's Serviço Organizar grupo
 
+### Criar grupo:
+* Disponibilidade: 99,9%
+* Escala: 24/7
+* Tempo de resposta máximo: 300 ms
+* SLA Suporte: Prioridade alta (2 horas)
+
+### Definir rotas:
+* Disponibilidade: 99,9%
+* Escala: 24/7
+* Tempo de resposta máximo: 1000 ms
+* SLA Suporte: Prioridade normal (4 horas)
+
+### Preencher requisitos do grupo:
+* Disponibilidade: 99,9%
+* Escala: 24/7
+* Tempo de resposta máximo: 300 ms
+* SLA Suporte: Prioridade normal (4 horas)
+
 ## Serviço Autenticar Ciclista
 
 ![Captura de tela 2024-05-02 205343](https://github.com/yuripopic/Cycling_Match/assets/88105038/0f1825be-a468-40ac-99c1-757a0161794e)
 
 ### Políticas e SLA's Serviço Autenticar ciclista
 
+### Autenticar ciclista:
+* Disponibilidade: 99,9%
+* Escala: 24/7
+* Tempo de resposta máximo: 200 ms
+* SLA Suporte: Prioridade normal (4 horas)
+
+### Aprovar entrada do ciclista:
+* Disponibilidade: 99,9%
+* Escala: 24/7
+* Tempo de resposta máximo: 200 ms
+* SLA Suporte: Prioridade normal (4 horas)
 
