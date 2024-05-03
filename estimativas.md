@@ -5,7 +5,7 @@
 | UC1: Criar grupo     | 5                 | 3                 | 2         | 5                   | 15         | 15  | 23  | 9,58 |
 | UC2: Pesquisar grupo | 3                 | 3                 | 2         | 1                   | 9          | 9   | 23  | 5,75 |
 | UC3: Solicitar entrada | 3               | 3                 | 2         | 2                   | 10         | 10  | 23  | 6,39 |
-| UC4: Confirmar presença | 3               | 3                 | 3         | 3                   | 12         | 12  | 23  | 7,67 |
+| UC4: Confirmar presença | 3               | 3                | 3         | 3                   | 12         | 12  | 23  | 7,67 |
 | Total                | 14                | 12                | 9         | 11                  | 46         | 46  | 23  | 29,39|
 
 
@@ -14,25 +14,25 @@
 - **UC1: Criar grupo**
   - **Tipo de interação**: usuário interagindo através de interface gráfica.
   - **Regras de negócio**: Mais de três.
-  - **Entidades**: Grupo, Organizador, Informações do passeio
+  - **Entidades**: Grupo, Organizador
   - **Tipo de manipulação**: Criar, Atualizar
 
 - **UC2: Pesquisar grupo**
   - **Tipo de interação**: Um usuário interagindo através de interface gráfica.
   - **Regras de negócio**: Mais de três.
-  - **Entidades**: Grupo, Ciclista, Informações do grupo
+  - **Entidades**: Grupo, Ciclista
   - **Tipo de manipulação**: Ler, Excluir
 
 - **UC3: Solicitar entrada**
   - **Tipo de interação**: Um usuário interagindo através de interface gráfica.
   - **Regras de negócio**: Mais de três.
-  - **Entidades**: Ciclista, Perfil
+  - **Entidades**: Ciclista, Grupo
   - **Tipo de manipulação**: Criar
 
 - **UC4: Confirmar presença**
   - **Tipo de interação**: Um usuário interagindo através de interface gráfica.
   - **Regras de negócio**: Mais de três.
-  - **Entidades**: Ciclista, Notificação, Informações do passeio, Lista de confirmados
+  - **Entidades**: Ciclista, Grupo, Lista de confirmados
   - **Tipo de manipulação**: Atualizar
 
 ## Estimar esforço, prazo e custo:
