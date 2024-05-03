@@ -31,7 +31,7 @@
 * Tempo de resposta máximo: 300 ms
 * SLA Suporte: Prioridade normal (4 horas)
 
-### Listar Organizador:
+### Listar Organizadores:
 * Disponibilidade: 99,9%
 * Escala: 24/7
 * Tempo de resposta máximo: 300 ms
