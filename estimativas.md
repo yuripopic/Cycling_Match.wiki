@@ -51,7 +51,7 @@
 - Jornada: 8 horas por dia
 - Prazo de entrega: 25 dias
 
- **Custo total: (3 pessoas X R$70,00) X 8 horas X 25 dias  = R$42.000,00**
+ **Custo total: (3 pessoas X R$70,00) X 8 horas X 20 dias  = R$33.600,00**
 
 ## Distribuir esforço de acordo com a complexidade:
 
