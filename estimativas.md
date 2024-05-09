@@ -67,8 +67,8 @@
 
 |CASOS DE USO             | % PARTICIPAÇÃO | Dias |
 |-------------------------|----------------|------|
-|UC1: Criar grupo         | 25.00%         |  5   |
-|UC2: Pesquisar grupo     | 25.00%         |  5   |
-|UC3: Solicitar entrada   | 25.00%         |  5   |
-|UC4: Confirmar presença  | 25.00%         |  5   |
-| total PUC               | 100%           | 20   |
+|UC1: Criar grupo         | 32.55%         |  8   |
+|UC2: Pesquisar grupo     | 19.57%         |  5   |
+|UC3: Solicitar entrada   | 21.73%         |  6   |
+|UC4: Confirmar presença  | 26.15%         |  6   |
+| total PUC               | 100%           | 25  |
