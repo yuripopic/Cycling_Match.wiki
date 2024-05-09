@@ -56,7 +56,8 @@
 
 ## Diagrama UML
 
-![Captura de tela 2024-05-09 201959](https://github.com/yuripopic/Cycling_Match/assets/88105038/7cbfd9b1-e7ef-454b-9a88-1fa2fe10aab0)
+
+![Captura de tela 2024-05-09 202408](https://github.com/yuripopic/Cycling_Match/assets/88105038/1e919e6f-fc55-4eb3-ba70-7ad6e5f64cd2)
 
 
 
