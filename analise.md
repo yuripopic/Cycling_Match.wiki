@@ -142,6 +142,7 @@ ________________________________________________________________________________
 
 <img width="256" alt="serviço organizar grupo" src="https://github.com/yuripopic/Cycling_Match/assets/85034429/003bb106-d0ab-4ce4-bad9-7136ea2212a4">
 
+
 <img width="256" alt="serviço autenticar" src="https://github.com/yuripopic/Cycling_Match/assets/85034429/6afa5d29-b681-4c68-82a9-b0f3df9362c1">
 
 
