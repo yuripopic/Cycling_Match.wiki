@@ -140,7 +140,8 @@ ________________________________________________________________________________
 
 ![Captura de tela 2024-05-02 202410](https://github.com/yuripopic/Cycling_Match/assets/88105038/2e998ce2-32ce-4eae-a038-78836e68c2ae)
 
-<img width="256" alt="serviço organizar grupo" src="https://github.com/yuripopic/Cycling_Match/assets/85034429/003bb106-d0ab-4ce4-bad9-7136ea2212a4">
+
+<img width="152" alt="serviço organizar grupo" src="https://github.com/yuripopic/Cycling_Match/assets/85034429/f7cb7f65-815a-4fec-bdd7-d5c2186ae654">
 
 
 <img width="256" alt="serviço autenticar" src="https://github.com/yuripopic/Cycling_Match/assets/85034429/6afa5d29-b681-4c68-82a9-b0f3df9362c1">
