@@ -90,7 +90,7 @@
 
 ## Serviço Autenticar Ciclista
 
-![Captura de tela 2024-05-02 205343](https://github.com/yuripopic/Cycling_Match/assets/88105038/0f1825be-a468-40ac-99c1-757a0161794e)
+<img width="872" alt="autenticar" src="https://github.com/yuripopic/Cycling_Match/assets/85034429/c6df71ec-d0ef-4de3-a5fd-3cd3904915c4">
 
 ### Políticas e SLA's Serviço Autenticar ciclista
 
