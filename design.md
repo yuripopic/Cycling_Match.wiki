@@ -27,7 +27,8 @@
 
 ## Diagrama UML
 
-![f08f7a0c-a05f-41ee-a22e-fada93c54175](https://github.com/yuripopic/Cycling_Match/assets/88105038/95fbcf9e-4724-4c9a-bf77-95ad9eb0937a)
+![Captura de tela 2024-05-09 200039](https://github.com/yuripopic/Cycling_Match/assets/88105038/ddd6b3f3-9e52-4662-a676-b53d45004b9f)
+
 
 
 ## Serviço Lista
