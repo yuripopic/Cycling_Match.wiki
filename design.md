@@ -56,7 +56,8 @@
 
 ## Diagrama UML
 
-![da96251f-f244-4142-aaab-0cd8f550d43c](https://github.com/yuripopic/Cycling_Match/assets/88105038/b8962836-72f2-4514-9127-b1c28e23cbc8)
+![Captura de tela 2024-05-09 201959](https://github.com/yuripopic/Cycling_Match/assets/88105038/7cbfd9b1-e7ef-454b-9a88-1fa2fe10aab0)
+
 
 
 ## Serviço Organizar grupo
