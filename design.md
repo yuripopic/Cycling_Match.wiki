@@ -114,4 +114,5 @@
 
 ## Diagrama UML
 
-![bb35bb63-09e9-4d09-aa3e-dc61447b2a3c](https://github.com/yuripopic/Cycling_Match/assets/88105038/cefd8c44-1cfd-4d9b-80e9-65bfd9a1293c)
+![Captura de tela 2024-05-09 203814](https://github.com/yuripopic/Cycling_Match/assets/88105038/3014ee57-c27b-4bc2-9ba1-3c90e93296a1)
+
