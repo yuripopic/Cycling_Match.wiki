@@ -87,7 +87,7 @@
 
 ## Diagrama UML
 
-![f3cc0bba-d823-4919-91c2-3822d08c3d51](https://github.com/yuripopic/Cycling_Match/assets/88105038/e03c76c9-fa76-4b77-8eae-e1acd9cde2c5)
+<img width="551" alt="Captura de tela 2024-05-09 202934" src="https://github.com/yuripopic/Cycling_Match/assets/85034429/c5782463-b096-4b88-8255-369bb19aee9c">
 
 
 ## Serviço Autenticar Ciclista
