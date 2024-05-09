@@ -10,7 +10,8 @@
 * SLA Suporte: Prioridade alta (2 horas) 
 
 ## Diagrama UML
-![Captura de tela 2024-05-09 195432](https://github.com/yuripopic/Cycling_Match/assets/88105038/08d52beb-2f91-42cb-bfd8-f839f6e590d9)
+
+![Captura de tela 2024-05-09 195641](https://github.com/yuripopic/Cycling_Match/assets/88105038/15d67347-660e-4954-a397-3866ee9a8228)
 
 
 ## Serviço Organizador
