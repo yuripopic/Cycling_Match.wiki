@@ -140,11 +140,10 @@ ________________________________________________________________________________
 
 ![Captura de tela 2024-05-02 202410](https://github.com/yuripopic/Cycling_Match/assets/88105038/2e998ce2-32ce-4eae-a038-78836e68c2ae)
 
+<img width="256" alt="serviço organizar grupo" src="https://github.com/yuripopic/Cycling_Match/assets/85034429/003bb106-d0ab-4ce4-bad9-7136ea2212a4">
 
-![Captura de tela 2024-05-02 202428](https://github.com/yuripopic/Cycling_Match/assets/88105038/aa7f0a32-9c2b-4ed4-b190-1f0751a2301f)
+<img width="256" alt="serviço autenticar" src="https://github.com/yuripopic/Cycling_Match/assets/85034429/6afa5d29-b681-4c68-82a9-b0f3df9362c1">
 
-
-![Captura de tela 2024-05-02 202444](https://github.com/yuripopic/Cycling_Match/assets/88105038/43b72502-47a6-4b8a-b0e9-253b6dcadd8c)
 
 ## Análise de gaps identificando quais serviços serão desenvolvidos e quais poderão ser reusados
 
