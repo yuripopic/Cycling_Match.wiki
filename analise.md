@@ -150,7 +150,7 @@ ________________________________________________________________________________
 
 | Operações                    | Classificações |
 |------------------------------|----------------|
-| Autenticar ciclista          | Desenvolver    |
+| Autenticar                   | Desenvolver    |
 | Criar grupo                  | Desenvolver    |
 | Exibir mensagens             | Desenvolver    |
 | Inserir Ciclista no grupo    | Desenvolver    |
