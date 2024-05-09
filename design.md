@@ -9,7 +9,7 @@
 * Tempo de resposta máximo: 500 ms
 * SLA Suporte: Prioridade alta (2 horas) 
 
-##Diagram UML
+## Diagrama UML
 ![6bcb05bd-5998-40fb-81ed-4365e835f76f](https://github.com/yuripopic/Cycling_Match/assets/88105038/62a03ed3-2670-4170-b384-87fb7b900846)
 
 ## Serviço Organizador
@@ -23,7 +23,7 @@
 * Tempo de resposta máximo: 500 ms
 * SLA Suporte: Prioridade alta (2 horas) 
 
-##Diagram UML
+## Diagrama UML
 
 ![f08f7a0c-a05f-41ee-a22e-fada93c54175](https://github.com/yuripopic/Cycling_Match/assets/88105038/95fbcf9e-4724-4c9a-bf77-95ad9eb0937a)
 
@@ -51,7 +51,7 @@
 * Tempo de resposta máximo: 300 ms
 * SLA Suporte: Prioridade alta (2 horas)
 
-##Diagram UML
+## Diagrama UML
 
 ![da96251f-f244-4142-aaab-0cd8f550d43c](https://github.com/yuripopic/Cycling_Match/assets/88105038/b8962836-72f2-4514-9127-b1c28e23cbc8)
 
@@ -80,7 +80,7 @@
 * Tempo de resposta máximo: 300 ms
 * SLA Suporte: Prioridade normal (4 horas)
 
-##Diagram UML
+## Diagrama UML
 
 ![f3cc0bba-d823-4919-91c2-3822d08c3d51](https://github.com/yuripopic/Cycling_Match/assets/88105038/e03c76c9-fa76-4b77-8eae-e1acd9cde2c5)
 
@@ -103,4 +103,6 @@
 * Tempo de resposta máximo: 200 ms
 * SLA Suporte: Prioridade normal (4 horas)
 
+## Diagrama UML
 
+![bb35bb63-09e9-4d09-aa3e-dc61447b2a3c](https://github.com/yuripopic/Cycling_Match/assets/88105038/cefd8c44-1cfd-4d9b-80e9-65bfd9a1293c)
