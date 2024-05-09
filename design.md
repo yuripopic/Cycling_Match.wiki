@@ -91,12 +91,14 @@
 * Tempo de resposta máximo: 200 ms
 * SLA Suporte: Prioridade normal (4 horas)
 
+
+
 ## Diagrama UML
 
 <img width="551" alt="Captura de tela 2024-05-09 202934" src="https://github.com/yuripopic/Cycling_Match/assets/85034429/c5782463-b096-4b88-8255-369bb19aee9c">
 
 
-## Serviço Autenticar Ciclista
+## Serviço Autenticar 
 
 <img width="872" alt="autenticar" src="https://github.com/yuripopic/Cycling_Match/assets/85034429/c6df71ec-d0ef-4de3-a5fd-3cd3904915c4">
 
