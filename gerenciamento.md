@@ -12,9 +12,9 @@
 * Ações corretivas: Implementar técnicas de cache inteligente, otimização de consultas de banco de dados e monitoramento contínuo do sistema de atualização.
 
 
-'''
-
-'''
+```
+ds
+```
 
 
 ### Mapeamento da atividade dos usuários:
