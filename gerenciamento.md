@@ -18,4 +18,4 @@
 * Descrição: Calcula o tempo médio que os participantes levam para confirmar sua presença em um passeio, permitindo a remoção automática dos não confirmados da lista e atualizando a lista de confirmados apenas com respostas positivas.
 * Alerta: Se o tempo médio de confirmação ultrapassar um limite definido, acionar um alerta para a equipe de DEVOPS para investigar possíveis problemas de comunicação ou de desempenho do sistema de confirmação.
 * Incidência: Atrasos na confirmação podem resultar em listas desatualizadas e afetar a organização e a logística do passeio.
-Ações corretivas: Otimizar o processo de confirmação, fornecer lembretes automáticos aos participantes e ajustar a interface do usuário para facilitar a confirmação.
+* Ações corretivas: Otimizar o processo de confirmação, fornecer lembretes automáticos aos participantes e ajustar a interface do usuário para facilitar a confirmação.
