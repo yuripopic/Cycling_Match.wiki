@@ -12,7 +12,6 @@
 
 * Ações corretivas: Implementar técnicas de cache inteligente, otimização de consultas de banco de dados e monitoramento contínuo do sistema de atualização.
 
-***
 
 ## Mapeamento da atividade dos usuários:
 
@@ -24,7 +23,6 @@
 
 * Ações corretivas: Aprimorar a lógica de rastreamento de atividades, validar e verificar as entradas do usuário, e implementar medidas para incentivar a participação ativa.
 
-***
 
 ## Tempo médio de confirmação da presença:
 
