@@ -22,3 +22,15 @@
 * SLA de resolução do problema: 6 horas - Média prioridade
 
 * Incidência: Inconsistências nos dados de participação podem afetar diretamente na integridade do grupo, tanto pelos ciclistas, quanto pelos organizadores.
+
+## Tempo médio de confirmação da presença:
+
+* Descrição: Calcula o tempo médio que os participantes levam para confirmar sua presença em um passeio, permitindo a remoção automática dos não confirmados da lista e atualizando a lista de confirmados apenas com respostas positivas.
+
+* Alerta: Se o tempo médio de confirmação ultrapassar um limite definido pelo organizador do grupo (limite de 7 dias), acionar um alerta para a equipe de DEVOPS para investigar possíveis problemas de comunicação ou de desempenho do sistema de confirmação.
+* SLA de atualização periódica: 2 horas
+* SLA de resolução do problema: 6 horas - Média prioridade
+
+* Incidência: Atrasos na confirmação podem resultar em listas desatualizadas e afetar a organização do passeio.
+
+* Ações corretivas: Fornecer lembretes automáticos aos participantes e ajustar a interface do usuário para facilitar a confirmação.
