@@ -35,4 +35,6 @@
 
 * Ações corretivas: Fornecer lembretes automáticos aos participantes e ajustar a interface do usuário para facilitar a confirmação.
 
+***
+
 # Métricas de negócio 
