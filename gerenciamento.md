@@ -40,6 +40,9 @@
 # Métricas de negócio 
 
 1. Otimização na organização dos grupos, facilitando o acesso a ele e permitindo que as informações do passeio e dos membros sejam facilmente acessadas.
-2. Verificação de perfil dos ciclistas e dos organizadores, garantindo uma melhor segurança 
+
+2. Verificação de perfil dos ciclistas e dos organizadores, garantindo uma melhor segurança.
+
 3. Acesso a grupos ativos e próximos a localização do ciclista.
+
 4. Exibição dos dados de desempenho do ciclista durante o trajeto.
