@@ -11,12 +11,14 @@
 * [✏️ Fase de Modelagem](https://github.com/yuripopic/Cycling_Match/wiki/modelo)
 * [🔍 Fase de Análise](https://github.com/yuripopic/Cycling_Match/wiki/analise)
 * [🖌️ Fase de Design](https://github.com/yuripopic/Cycling_Match/wiki/design)
+* [🗺️ Fase de Gerenciamento](https://github.com/yuripopic/Cycling_Match/wiki/gerenciamento)
 * [⚙️ Requisitos não Funcionais](https://github.com/yuripopic/Cycling_Match/wiki/docs)
 * [📋 Itens de Configuração (IC's)](https://github.com/yuripopic/Cycling_Match/wiki/ics)
 * [🗺️ Plano de Projeto: Escopo/Backlog](https://github.com/yuripopic/Cycling_Match/wiki/escopo)
 * [🗺️ Plano de Projeto: Identificar e Analisar Riscos](https://github.com/yuripopic/Cycling_Match/wiki/analise_risco)
 * [⏳ Estimativas](https://github.com/yuripopic/Cycling_Match/wiki/estimativas)
 * [🗺️ Plano de Projeto: Cronograma Orçamento e Quadro Kanban](https://github.com/yuripopic/Cycling_Match/wiki/cronograma)
+
 
 ***
 
