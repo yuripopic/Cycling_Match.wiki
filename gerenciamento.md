@@ -3,6 +3,7 @@
 ## Métricas de Funcionamento
 
 ### Taxa de atualização das informações:
+
 * Descrição: Mede a frequência com que as informações na lista são atualizadas para garantir que sejam as mais recentes, refletindo adições e remoções em tempo real pelos organizadores ou pelo sistema.
 
 * Alerta: Se a taxa de atualização cair abaixo de um limiar definido, sinalizar à equipe de DEVOPS para investigar possíveis problemas de sincronização ou de desempenho do sistema de atualização.
@@ -14,6 +15,7 @@
 ***
 
 ### Mapeamento da atividade dos usuários:
+
 * Descrição: Acompanha as atividades dos usuários, permitindo apresentar dados precisos sobre o número de passeios nos quais um usuário se inscreveu ou organizou, em comparação com a taxa de passeios realmente realizados, bem como o tempo de participação.
 
 * Alerta: Caso esteja acontecendo incorretamente o cálculo da taxa de grupos em atividade do usuário pela sua frequência de confirmação, emitir um alerta para a equipe de DEVOPS para análise e correção.
@@ -25,7 +27,11 @@
 ***
 
 ### Tempo médio de confirmação da presença:
+
 * Descrição: Calcula o tempo médio que os participantes levam para confirmar sua presença em um passeio, permitindo a remoção automática dos não confirmados da lista e atualizando a lista de confirmados apenas com respostas positivas.
+
 * Alerta: Se o tempo médio de confirmação ultrapassar um limite definido, acionar um alerta para a equipe de DEVOPS para investigar possíveis problemas de comunicação ou de desempenho do sistema de confirmação.
+
 * Incidência: Atrasos na confirmação podem resultar em listas desatualizadas e afetar a organização e a logística do passeio.
+
 * Ações corretivas: Otimizar o processo de confirmação, fornecer lembretes automáticos aos participantes e ajustar a interface do usuário para facilitar a confirmação.
