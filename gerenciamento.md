@@ -34,3 +34,5 @@
 * Incidência: Atrasos na confirmação podem resultar em listas desatualizadas e afetar a organização do passeio.
 
 * Ações corretivas: Fornecer lembretes automáticos aos participantes e ajustar a interface do usuário para facilitar a confirmação.
+
+# Métricas de negócio 
