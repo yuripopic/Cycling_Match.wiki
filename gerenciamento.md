@@ -13,8 +13,6 @@
 
 ***
 
-
-
 ### Mapeamento da atividade dos usuários:
 * Descrição: Acompanha as atividades dos usuários, permitindo apresentar dados precisos sobre o número de passeios nos quais um usuário se inscreveu ou organizou, em comparação com a taxa de passeios realmente realizados, bem como o tempo de participação.
 
@@ -23,6 +21,8 @@
 * Incidência: Inconsistências nos dados de participação podem afetar a confiabilidade e a eficácia do sistema, levando a decisões imprecisas ou problemas de planejamento.
 
 * Ações corretivas: Aprimorar a lógica de rastreamento de atividades, validar e verificar as entradas do usuário, e implementar medidas para incentivar a participação ativa.
+
+***
 
 ### Tempo médio de confirmação da presença:
 * Descrição: Calcula o tempo médio que os participantes levam para confirmar sua presença em um passeio, permitindo a remoção automática dos não confirmados da lista e atualizando a lista de confirmados apenas com respostas positivas.
