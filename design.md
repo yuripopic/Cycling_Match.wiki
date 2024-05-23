@@ -4,7 +4,7 @@
 
 ### Políticas e SLA's Serviço Ciclista
 ### Cadastrar Ciclista:
-* Disponibilidade: 99,9%
+* Disponibilidade: 99,5%
 * Escala: 24/7
 * Tempo de resposta máximo: 500 ms
 * SLA Suporte: Prioridade alta (2 horas) 
@@ -20,7 +20,7 @@
 
 ## Políticas e SLA's Serviço Organizador
 ### Cadastrar Organizador:
-* Disponibilidade: 99,9%
+* Disponibilidade: 99,5%
 * Escala: 24/7
 * Tempo de resposta máximo: 500 ms
 * SLA Suporte: Prioridade alta (2 horas) 
@@ -37,19 +37,19 @@
 ## Políticas e SLA's Serviço Lista
 
 ### Listar Ciclistas:
-* Disponibilidade: 99,9%
+* Disponibilidade: 99,5%
 * Escala: 24/7
 * Tempo de resposta máximo: 300 ms
 * SLA Suporte: Prioridade normal (4 horas)
 
 ### Listar Organizadores:
-* Disponibilidade: 99,9%
+* Disponibilidade: 99,5%
 * Escala: 24/7
 * Tempo de resposta máximo: 300 ms
 * SLA Suporte: Prioridade normal (4 horas) 
 
 ### Listar Confirmados:
-* Disponibilidade: 99,9%
+* Disponibilidade: 99,5%
 * Escala: 24/7
 * Tempo de resposta máximo: 300 ms
 * SLA Suporte: Prioridade alta (2 horas)
@@ -68,7 +68,7 @@
 ### Políticas e SLA's Serviço Organizar grupo
 
 ### Criar grupo:
-* Disponibilidade: 99,9%
+* Disponibilidade: 99,5%
 * Escala: 24/7
 * Tempo de resposta máximo: 300 ms
 * SLA Suporte: Prioridade alta (2 horas)
@@ -80,13 +80,13 @@
 * SLA Suporte: Prioridade normal (4 horas)
 
 ### Preencher requisitos do grupo:
-* Disponibilidade: 99,9%
+* Disponibilidade: 99,5%
 * Escala: 24/7
 * Tempo de resposta máximo: 300 ms
 * SLA Suporte: Prioridade normal (4 horas)
 
 ### Aprovar entrada do ciclista:
-* Disponibilidade: 99,9%
+* Disponibilidade: 99,5%
 * Escala: 24/7
 * Tempo de resposta máximo: 200 ms
 * SLA Suporte: Prioridade normal (4 horas)
@@ -106,7 +106,7 @@
 ### Políticas e SLA's Serviço Autenticar ciclista
 
 ### Autenticar ciclista:
-* Disponibilidade: 99,9%
+* Disponibilidade: 99,5%
 * Escala: 24/7
 * Tempo de resposta máximo: 200 ms
 * SLA Suporte: Prioridade normal (4 horas)
