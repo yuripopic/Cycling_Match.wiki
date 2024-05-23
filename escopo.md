@@ -73,38 +73,9 @@
 </table>
 
 # Backlog
-<table>
-  <tr>
-    <th>História</th>
-    <th>Descrição</th>
-    <th>Prioridade</th>
-  </tr>
-  <tr>
-    <td>H1</td>
-    <td>
-      Criar Grupo: Como um organizador do Cycling Match, desejo criar um novo grupo de ciclistas para organizar passeios. <br>
-    </td>
-    <td>Alta</td>
-  </tr>
-  <tr>
-    <td>H2</td>
-    <td>
-      Pesquisar Grupo: Como um ciclista do Cycling Match, desejo encontrar grupos de ciclistas para participar de passeios. <br>
-    </td>
-    <td>Alta</td>
-  </tr>
-  <tr>
-    <td>H3</td>
-    <td>
-      Solicitar Entrada no Grupo: Como um ciclista do Cycling Match, desejo solicitar entrada em um grupo de ciclistas para participar de um passeio. <br>
-    </td>
-    <td>Média</td>
-  </tr>
-  <tr>
-    <td>H4</td>
-    <td>
-      Confirmar Presença no Passeio: Como um ciclista do Cycling Match, desejo confirmar minha presença em um passeio organizado por um grupo. <br>
-    </td>
-    <td>Média</td>
-  </tr>
-</table>
+| História | Descrição                                                                                                                                              | Prioridade | Funcionalidade(s) Relacionada(s)             |
+|----------|--------------------------------------------------------------------------------------------------------------------------------------------------------|------------|----------------------------------------------|
+| H1       | Criar Grupo: Como um organizador do Cycling Match, desejo criar um novo grupo de ciclistas para organizar passeios.                                     | Alta       | Criar grupo                                  |
+| H2       | Pesquisar Grupo: Como um ciclista do Cycling Match, desejo encontrar grupos de ciclistas para participar de passeios.                                  | Alta       | Pesquisar grupo                              |
+| H3       | Solicitar Entrada no Grupo: Como um ciclista do Cycling Match, desejo solicitar entrada em um grupo de ciclistas para participar de um passeio.         | Média      | Solicitar entrada no grupo                   |
+| H4       | Confirmar Presença no Passeio: Como um ciclista do Cycling Match, desejo confirmar minha presença em um passeio organizado por um grupo.                | Média      | Confirma passeio/presença                    |
