@@ -3,9 +3,8 @@
 | Operação                         | Tipo       |
 |----------------------------------|------------|
 | Cadastrar ciclista               | Entidade   |
-|  Cadastrar organizador           | Entidade   |
+| Cadastrar organizador            | Entidade   |
 | Incluir na lista                 | Tarefa     |
-| Escolher grupo                   | Tarefa     |
 | Preencher informações do passeio | Tarefa     |
 | Organizar grupo                  | Tarefa     |
 | Pesquisar grupo                  | Tarefa     |
