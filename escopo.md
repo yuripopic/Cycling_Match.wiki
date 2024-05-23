@@ -9,7 +9,7 @@
   <tr>
     <td>H1</td>
     <td>Criar Grupo</td>
-    <td>Como um usuário do Cycling Match, desejo criar um novo grupo de ciclistas para organizar passeios.</td>
+    <td>Como um organizador do Cycling Match, desejo criar um novo grupo de ciclistas para organizar passeios.</td>
   </tr>
   <tr>
     <td></td>
@@ -26,7 +26,7 @@
   <tr>
     <td>H2</td>
     <td>Pesquisar Grupo</td>
-    <td>Como um usuário do Cycling Match, desejo encontrar grupos de ciclistas para participar de passeios.</td>
+    <td>Como um ciclista do Cycling Match, desejo encontrar grupos de ciclistas para participar de passeios.</td>
   </tr>
   <tr>
     <td></td>
@@ -41,7 +41,7 @@
   <tr>
     <td>H3</td>
     <td>Solicitar Entrada no Grupo</td>
-    <td>Como um usuário do Cycling Match, desejo solicitar entrada em um grupo de ciclistas para participar de um passeio.</td>
+    <td>Como um ciclista do Cycling Match, desejo solicitar entrada em um grupo de ciclistas para participar de um passeio.</td>
   </tr>
   <tr>
     <td></td>
@@ -57,7 +57,7 @@
   <tr>
     <td>H4</td>
     <td>Confirmar Presença no Passeio</td>
-    <td>Como um usuário do Cycling Match, desejo confirmar minha presença em um passeio organizado por um grupo.</td>
+    <td>Como um ciclista do Cycling Match, desejo confirmar minha presença em um passeio organizado por um grupo.</td>
   </tr>
   <tr>
     <td></td>
@@ -82,28 +82,28 @@
   <tr>
     <td>H1</td>
     <td>
-      Criar Grupo: Como um usuário do Cycling Match, desejo criar um novo grupo de ciclistas para organizar passeios. <br>
+      Criar Grupo: Como um organizador do Cycling Match, desejo criar um novo grupo de ciclistas para organizar passeios. <br>
     </td>
     <td>Alta</td>
   </tr>
   <tr>
     <td>H2</td>
     <td>
-      Pesquisar Grupo: Como um usuário do Cycling Match, desejo encontrar grupos de ciclistas para participar de passeios. <br>
+      Pesquisar Grupo: Como um ciclista do Cycling Match, desejo encontrar grupos de ciclistas para participar de passeios. <br>
     </td>
     <td>Alta</td>
   </tr>
   <tr>
     <td>H3</td>
     <td>
-      Solicitar Entrada no Grupo: Como um usuário do Cycling Match, desejo solicitar entrada em um grupo de ciclistas para participar de um passeio. <br>
+      Solicitar Entrada no Grupo: Como um ciclista do Cycling Match, desejo solicitar entrada em um grupo de ciclistas para participar de um passeio. <br>
     </td>
     <td>Média</td>
   </tr>
   <tr>
     <td>H4</td>
     <td>
-      Confirmar Presença no Passeio: Como um usuário do Cycling Match, desejo confirmar minha presença em um passeio organizado por um grupo. <br>
+      Confirmar Presença no Passeio: Como um ciclista do Cycling Match, desejo confirmar minha presença em um passeio organizado por um grupo. <br>
     </td>
     <td>Média</td>
   </tr>
