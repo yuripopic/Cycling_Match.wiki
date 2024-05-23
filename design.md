@@ -95,7 +95,8 @@
 
 ## Diagrama UML
 
-<img width="551" alt="Captura de tela 2024-05-09 202934" src="https://github.com/yuripopic/Cycling_Match/assets/85034429/c5782463-b096-4b88-8255-369bb19aee9c">
+
+<img width="551" alt="329413468-c5782463-b096-4b88-8255-369bb19aee9c" src="https://github.com/yuripopic/Cycling_Match/assets/88105038/3ba8b56e-9395-403c-9094-34931f065c00">
 
 
 ## Serviço Autenticar 
