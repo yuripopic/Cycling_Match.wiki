@@ -34,9 +34,11 @@ Essas funcionalidades podem ajudar a tornar o CyclingMatch uma plataforma abrang
 
 ## Técnicas de Reuso
 
-* Padrões de projeto e Padrões de arquitetura;
-* Linhas de Produto de Software;
-* Desenvolvimento Baseado em Componentes;
+| Técnica                               | Organização               | Reutilização                   | Escalabilidade                 | Flexibilidade                  | Modularidade                  | Eficiência de Desenvolvimento | Testabilidade                  |
+|---------------------------------------|---------------------------|--------------------------------|--------------------------------|--------------------------------|--------------------------------|--------------------------------|--------------------------------|
+| Padrões de Projeto e Padrões de Arquitetura | Facilita a manutenção e evolução do código. | Permite reutilizar código em diferentes partes do app. | Facilita a escalabilidade e independência de funcionalidades. | Permite modificar ou adicionar funcionalidades sem grandes impactos. | N/A                            | N/A                            | N/A                            |
+| Desenvolvimento Baseado em Componentes | N/A                       | Componentes podem ser usados em várias partes do app. | N/A                            | N/A                            | Facilita manutenção e atualização de partes específicas. | Permite desenvolvimento paralelo e rápido. | Componentes isolados são mais fáceis de testar. |
+
 
 ## Notícia Escolhida
 [Pedalar em grupos de ciclismo é uma boa ideia?](https://blog.diasbike.com.br/cicloturismo-mobilidade-urbana-esportes/pedalar-grupos-ciclismo-boa-ideia/)
