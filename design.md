@@ -63,7 +63,8 @@
 
 ## Serviço Organizar grupo
 
-![Captura de tela 2024-05-02 205304](https://github.com/yuripopic/Cycling_Match/assets/88105038/986571d9-9dc0-4c26-89bd-25923b99f6ec)
+![327616656-986571d9-9dc0-4c26-89bd-25923b99f6ec](https://github.com/yuripopic/Cycling_Match/assets/88105038/999411e8-b1fd-4ae3-9695-5f054fa93ce7)
+
 
 ### Políticas e SLA's Serviço Organizar grupo
 
