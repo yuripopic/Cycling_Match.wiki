@@ -4,7 +4,7 @@
 
 * Descrição: Mede a frequência com que as informações na lista são atualizadas para garantir que sejam as mais recentes, refletindo adições e remoções em tempo real pelos organizadores ou pelo sistema.
 
-* Alerta: Se a taxa de atualização cair abaixo de 300 ms, sinalizar à equipe de DEVOPS para investigar possíveis problemas de sincronização ou de desempenho do sistema de atualização.
+* Alerta: Se a taxa de atualização ficar acima de 300 ms, sinalizar à equipe de DEVOPS para investigar possíveis problemas de sincronização ou de desempenho do sistema de atualização.
 * SLA de atualização periódica: 2 horas
 * SLA de resolução do problema: 4 horas - Alta prioridade
 
