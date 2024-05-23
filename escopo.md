@@ -50,8 +50,8 @@
       <strong>Critérios de Aceitação:</strong><br>
       - Deve ser possível visualizar os grupos disponíveis.<br>
       - Deve ser possível solicitar entrada em um grupo específico.<br>
-      - Os administradores do grupo devem receber uma notificação sobre a solicitação de entrada.<br>
-      - Os administradores do grupo devem poder aprovar ou recusar solicitações de entrada.
+      - Os organizadores do grupo devem receber uma notificação sobre a solicitação de entrada.<br>
+      - Os organizadores do grupo devem poder aprovar ou recusar solicitações de entrada.
     </td>
   </tr>
   <tr>
