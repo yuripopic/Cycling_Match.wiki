@@ -148,20 +148,17 @@ ________________________________________________________________________________
 
 ## Análise de gaps identificando quais serviços serão desenvolvidos e quais poderão ser reusados
 
-| Operações                   | Classificações | Justificativa e Método de Desenvolvimento/Reutilização                                   |
-|-----------------------------|----------------|------------------------------------------------------------------------------------------|
-| Autenticar                  | Desenvolver    | **Justificativa:** Necessário para garantir segurança específica do app. <br> **Método:** Desenvolver uma API segura com suporte a OAuth 2.0 e tokens. |
-| Criar grupo                 | Desenvolver    | **Justificativa:** Função central do app, precisa de características específicas. <br> **Método:** Desenvolver funcionalidade para criação e gerenciamento de grupos. |
-| Exibir mensagens            | Desenvolver    | **Justificativa:** Sistema de mensagens adaptado para ciclistas e notificações. <br> **Método:** Desenvolver sistema de mensagens em tempo real com WebSockets. |
-| Inserir Ciclista no grupo   | Desenvolver    | **Justificativa:** Essencial para administração dos grupos com lógica de verificação. <br> **Método:** Criar API para inserção de ciclistas com validação e notificações. |
-| Pesquisar grupo             | Desenvolver    | **Justificativa:** Pesquisa personalizada de grupos por filtros específicos. <br> **Método:** Implementar mecanismo de pesquisa com filtros por localização e tipo de passeio. |
-| Solicitar entrada no grupo  | Desenvolver    | **Justificativa:** Facilitar pedidos de entrada nos grupos com lógica de aprovação. <br> **Método:** Desenvolver interface de solicitação com backend para gerenciar pedidos. |
-| Confirma passeio/presença   | Desenvolver    | **Justificativa:** Importante para planejamento dos passeios com confirmação de presença. <br> **Método:** Criar sistema de RSVP com lembretes e confirmações. |
-| Obter informações do passeio| Desenvolver    | **Justificativa:** Detalhes específicos sobre passeios organizados pelos grupos. <br> **Método:** Desenvolver APIs para fornecer informações detalhadas dos passeios. |
-| Obter informações do ciclista| Desenvolver    | **Justificativa:** Informação personalizada do ciclista para melhor integração. <br> **Método:** Implementar sistema de perfil com estatísticas e histórico. |
-| Obter localização do ciclista| Reutilizar     | **Justificativa:** APIs confiáveis já fornecem serviços de localização. <br> **Método:** Integrar com APIs de localização como Google Maps. |
-| Obter informações de clima  | Reutilizar     | **Justificativa:** Serviços de previsão do tempo já existem e são confiáveis. <br> **Método:** Usar APIs de clima como OpenWeatherMap. |
-| Obter rotas próximas        | Reutilizar     | **Justificativa:** Serviços existentes já oferecem dados precisos de rotas. <br> **Método:** Integrar com APIs como Google Maps ou Strava. |
+| Operações                       | Classificações | Justificativa e Método de Desenvolvimento/Reutilização                                   |
+|---------------------------------|----------------|------------------------------------------------------------------------------------------|
+| Cadastrar ciclista              | Desenvolver    | **Justificativa:** Necessário para que ciclistas possam participar dos grupos. <br> **Método:** Desenvolver uma API para cadastro com validação de dados. |
+| Cadastrar organizador           | Desenvolver    | **Justificativa:** Organizador é essencial para criação e gerenciamento de grupos. <br> **Método:** Desenvolver uma API para cadastro com verificação de credenciais. |
+| Listar grupos                   | Desenvolver    | **Justificativa:** Facilita a busca por grupos de interesse dos ciclistas. <br> **Método:** Desenvolver funcionalidade de listagem com filtros por localização e tipo de passeio. |
+| Criar grupo                     | Desenvolver    | **Justificativa:** Função central do app, precisa de características específicas. <br> **Método:** Desenvolver funcionalidade para criação e gerenciamento de grupos. |
+| Definir rotas                   | Desenvolver    | **Justificativa:** Necessário para planejar passeios com informações de rotas. <br> **Método:** Implementar ferramenta para definir e salvar rotas para os passeios. |
+| Autenticar                      | Desenvolver    | **Justificativa:** Necessário para garantir segurança específica do app. <br> **Método:** Desenvolver uma API segura com suporte a OAuth 2.0 e tokens. |
+| Preencher informações do grupo  | Desenvolver    | **Justificativa:** Essencial para que grupos tenham todas as informações necessárias. <br> **Método:** Criar interface para inserção e edição de informações do grupo. |
+| Aprovar entrada do ciclista     | Desenvolver    | **Justificativa:** Controle necessário para manter a organização dos grupos. <br> **Método:** Desenvolver sistema para aprovar ou rejeitar pedidos de entrada no grupo. |
+
 
 
 
